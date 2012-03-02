@@ -1,1 +1,1 @@
-Welcome to the MobileHistorical wiki!
+For now, please visit [wiki.mobilehistorical.org](http://wiki.mobilehistorical.org/)

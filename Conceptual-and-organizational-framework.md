@@ -1,4 +1,4 @@
-##Stories## 
+##Stories##
 
 As of version 1.0, Curatescape uses Omeka in a somewhat unconventional manner, requiring users to add content according to specific organizational guidelines. While a standard Omeka repository may organize discrete items (often made up of one or more related media files) into a single collection and/or multiple exhibits, Curatescape exploits the item format to create place-based narratives, which may then be included in tours. Curatescape items are also known as "sites," "stories," or "locations." Here, we shall refer to them as "stories."
 

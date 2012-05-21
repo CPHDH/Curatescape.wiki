@@ -8,4 +8,6 @@ After saving, return to the item record and click the edit links next to each up
 
 ##Important Notes
 
-Be sure to review the [[Formatting requirements]] to reduce errors and ensure maximum compatibility.
+- Be sure to review the [[Formatting requirements]] to reduce errors and ensure maximum compatibility.
+- Be sure to include at least one image file in each story. 
+- Be sure to add a map location to each story.

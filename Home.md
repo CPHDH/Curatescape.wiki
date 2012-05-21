@@ -7,12 +7,10 @@ Curatescape is the set of tools used in the Mobile Historical initiative, includ
 ### How can I learn about specific projects or get involved? ###
 For more information about Curatescape and the Mobile Historical initiative, please visit [mobilehistorical.org](http://mobilehistorical.org/).
 
-### What is this wiki used for? ###
-The wiki is for technical documentation, issue tracking, and user guides that may be of use to existing developers, designers and participants within the Mobile Historical project.
-
 ***
 
 # User guide #
+The wiki is for technical documentation, issue tracking, and user guides that may be of use to existing developers, designers and participants within the Mobile Historical project.
 
 ## Planning ##
 - [[Basic information checklist]]

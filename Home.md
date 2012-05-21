@@ -11,22 +11,20 @@ For more information about Curatescape and the Mobile Historical initiative, ple
 The wiki is for technical documentation, issue tracking, and user guides that may be of use to existing developers, designers and participants within the Mobile Historical project.
 
 
-## Quickstart guide ##
-### Planning###
-- [[Preliminary details]]
+# User guide #
 
-### Server infrastructure ###
+## Planning ##
+- [[Basic information checklist]]
+
+## Server infrastructure ##
 - [[Server requirements]]
 - [[Installing Omeka]]
 - [[Configuring Omeka for Curatescape]] 
 
-### Content Creation ###
+## Content Creation ##
 - [[Conceptual framework]]
 - [[Formatting requirements]]
 - [[Adding content]]
-
-### Case Studies ###
-- [[Storytelling]]
 
 ## Client Applications ##
 
@@ -37,6 +35,9 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 ### App Store deployments ###
 - [[App Store]]
 - [[Google Play]]
+
+## Case Studies ##
+- [[Storytelling]] (Cleveland Historical)
 
 ##Bug Reporting and Feature Requests##
 - [GitHub issue tracking](https://github.com/CPHDH/MobileHistorical/issues) (GitHub account required)

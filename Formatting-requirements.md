@@ -1,4 +1,4 @@
-Information about formatting, file size, and file type requirements.
+Due to the cross-platform nature of Curatescape, the content must be carefully composed to work properly in each context (multiple desktop and mobile browsers, different iOS and Android hardware and software versions, etc). Please carefully review the Technical Requirements page to make sure your content meets basic compatibility standards. 
 
 ##Text##
 
@@ -17,8 +17,8 @@ __Warning:__ Copy-pasting text from rich text editors or word processors like Mi
 
 ####Suggested Style Guidelines####
 
--Double space between paragraphs
--Do not indent paragraphs (or enforce an alternate policy across all content)
+- Double space between paragraphs
+- Do not indent paragraphs (or enforce an alternate policy across all content)
 
 ####Suggested Text Length####
 
@@ -36,11 +36,11 @@ _As of MobileHistorical v. 1.0, citations are embedded within media captions (as
 
 ####Suggested Image Editing Tools####
 
--Paint (Windows, pre-installed)<nowiki>*</nowiki>
--Preview (Mac, pre-installed)
--[The GIMP](http://www.gimp.org ) (open source; Windows, Linux, Mac)
--[Seashore](http://seashore.sourceforge.net/The_Seashore_Project/About.html ) (open source; Mac)
--Adobe Photoshop or other premium/professional-grade image editing tools
+- Paint (Windows, pre-installed)<nowiki>*</nowiki>
+- Preview (Mac, pre-installed)
+- [The GIMP](http://www.gimp.org ) (open source; Windows, Linux, Mac)
+- [Seashore](http://seashore.sourceforge.net/The_Seashore_Project/About.html ) (open source; Mac)
+- Adobe Photoshop or other premium/professional-grade image editing tools
 
 _<nowiki>*</nowiki>Paint does not have an option for downsampling images but is fine for cropping, rotating, and resizing._
 
@@ -50,9 +50,9 @@ _<nowiki>*</nowiki>Paint does not have an option for downsampling images but is 
 
 ####Suggested Settings for Mobile Viewing####
 
--Filesize: 40Kb to 200Kb
--Dimensions: 800px on longest side
--Resolution: will vary between images (see [[Image Downsampling]])
+- Filesize: 40Kb to 200Kb
+- Dimensions: 800px on longest side
+- Resolution: will vary between images (see [[Image Downsampling]])
 
 _It is recommended to name files prior to upload according to the example: sitename-source-imagetitle.jpg_
 
@@ -60,31 +60,31 @@ _It is recommended to name files prior to upload according to the example: siten
 
 ####Suggested Audio Editing Tools####
 
--[Audacity](http://audacity.sourceforge.net/ ), including the [LAME MP3 Encoder](http://lame.sourceforge.net/ )
+- [Audacity](http://audacity.sourceforge.net/ ), including the [LAME MP3 Encoder](http://lame.sourceforge.net/ )
 
 ####Required File Format####
 
--MP3
+- MP3
 
 ####Suggested Settings for Mobile Streaming####
 
--Filesize: 1-2Mb maximum (see [[Adjusting Filesize in Audacity]])
+- Filesize: 1-2Mb maximum (see [[Adjusting Filesize in Audacity]])
 
 ##Video##
 
 ####Suggested Video Encoding Tools#### 
 
--[Handbrake](http://handbrake.fr/ ) ([[creating Handbrake presets]])
+- [Handbrake](http://handbrake.fr/ ) ([[creating Handbrake presets]])
 
 ####Required File Format####
 
--H.264 encoding
--MP4 file format
+- H.264 encoding
+- MP4 file format
 
 ####Suggested Settings for Mobile Streaming####
 
--Target size: 5Mb maximum
--Target bitrate (total): 400Kbps maximum
--Dimensions: 480px wide (height will depend on original aspect ratio)
+- Target size: 5Mb maximum
+- Target bitrate (total): 400Kbps maximum
+- Dimensions: 480px wide (height will depend on original aspect ratio)
 
 See also: [[creating Handbrake presets]]

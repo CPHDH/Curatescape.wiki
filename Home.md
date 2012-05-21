@@ -29,9 +29,11 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 - [[Storytelling]]
 
 ## Client Applications ##
+
 ### Customizing the client apps ###
 - [[Configuring the Global Variables]]
 - [[Customizing appearance (logos, branding, etc)]] 
+
 ### App Store deployments ###
 - [[App Store]]
 - [[Google Play]]

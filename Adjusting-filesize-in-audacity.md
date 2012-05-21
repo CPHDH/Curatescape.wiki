@@ -1,3 +1,5 @@
+[&larr;Wiki Home](https://github.com/CPHDH/MobileHistorical/wiki/) [&larr;Formatting Requirements](https://github.com/CPHDH/MobileHistorical/wiki/Formatting-requirements)
+
 -  If, after exporting an MP3 file, the file is larger than 1 MB, adjust the quality to lower the size
 
 - Follow the directions above under Formatting, but click on "Options" before hitting "Save"

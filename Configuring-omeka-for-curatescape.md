@@ -28,10 +28,10 @@ There are many settings to be configured in the MobileHistorical theme. Pay clos
 - **Android Marketplace Links**
 - **Meta Keywords**: SEO keywords
 - **About Text**: displayed on stealth mode homepage and serves as fallback if Twitter information is not available.
-- **Google Analytics** (free account required)
-- **Typekit** (free or premium account required)
+- **Google Analytics**: for visitor tracking (free account required)
+- **Typekit**: for adding custom fonts to the website (free or premium account required)
 - **Add This** (free account required)
-- **Twitter username** (free account required)
+- **Twitter username**: social networking (free account required)
 - **Twitter hashtag**: used to retrieve homepage Twitter "conversation" stream. NOTE: should match with the hashtag used for in-app sharing.
 - **Link color**: an HTML hexadecimal color code used to decorate links; supplied by Curatescape team
 - **Large Logo file**: file upload; supplied by Curatescape team
@@ -51,12 +51,12 @@ There are many settings to be configured in the MobileHistorical theme. Pay clos
 Install the 'MobileHistorical' plugins via FTP into the themes directory. See: [Getting Started with Plugins (Omeka.org)] (http://omeka.org/codex/Getting_Started_with_Plugins ).
 
 ###Required Plugins and Settings###
-- **Tour Builder**
-- **Mobile JSON**
-- **Image Tree**
-- **SendToAdminHeader**
+- **Tour Builder**: Adds the ability to collect item-based POIs and organize into sequential "tours."
+- **Mobile JSON**: Slight modification of Omeka's default JSON output functionality.
+- **Image Tree**: Breaks images into faster loading tiles for download to client apps.
+- **SendToAdminHeader**: Modifies the content entry process to help clarify the data model used in Curatescape v 1.0, which differs significantly from how typical Omeka archives are arranged. 
 
-- **Geolocation**
+- **Geolocation**: This is a slightly modified version of the standard Omeka Geolocation plugin. It is used to collect and display geodata for each POI.
 
  -  set your desired zoom level and coordinates
  -  set both width and height to 200px

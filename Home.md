@@ -38,9 +38,6 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 - [[Formatting requirements]]
 - [[Adding content]]
 
-## Case Studies ##
-- Cleveland Historical
- - [[Storytelling]]
 
 ##Bug Reporting and Feature Requests##
 - [GitHub issue tracking](https://github.com/CPHDH/MobileHistorical/issues) (GitHub account required)

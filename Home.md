@@ -23,4 +23,4 @@ As of Curatescape Version 1.0, client application source code is not publicly av
 - [DXY Solutions' Curatescape Trac](http://trac.dxysolutions.com/curatescape) (private account required; invitation-only)
 
 ##Frequently Asked Questions##
-- FAQ
+- [[FAQ]]

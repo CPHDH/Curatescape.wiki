@@ -34,9 +34,8 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 
 
 ## Content Creation ##
-- [[Conceptual framework]]
+- [[Conceptual and organizational framework]]
 - [[Formatting requirements]]
-- [[Adding content]]
 
 
 ##Bug Reporting and Feature Requests##

@@ -11,8 +11,8 @@ For more information about Curatescape and the Mobile Historical initiative, ple
 The wiki is for technical documentation, issue tracking, and user guides that may be of use to existing developers, designers and participants within the Mobile Historical project.
 
 Pages
-* [[Quickstart guide]]
-** [[Preliminary details]]
-** [[Server requirements]]
-** [[Installing Omeka]]
-** [[Configuring Omeka for Curatescape]]
+- [[Quickstart guide]]
+-- [[Preliminary details]]
+-- [[Server requirements]]
+-- [[Installing Omeka]]
+-- [[Configuring Omeka for Curatescape]]

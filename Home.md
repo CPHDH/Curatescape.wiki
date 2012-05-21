@@ -13,7 +13,7 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 ## Quickstart guide ##
 
 ### Planning###
-- [[Planning details]]
+- [[Preliminary details]]
 
 ### Server infrastructure ###
 - [[Server requirements]]
@@ -21,4 +21,6 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 - [[Configuring Omeka for Curatescape]] 
 
 ### Content Creation ###
-- [[Formatting]]
+- [[Conceptual framework]]
+- [[Text and media file formatting]]
+- [[Adding content]]

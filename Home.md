@@ -24,13 +24,7 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 
 ## Client applications setup ##
 
-### Customizing the client apps ###
-- [[Configuring the Global Variables]]
-- [[Customizing appearance (logos, branding, etc)]] 
-
-### App Store deployments ###
-- [[App Store]]
-- [[Google Play]]
+As of Curatescape Version 1.0, client application source code is not publicly available. To learn more, visit [mobilehistorical.org](http://mobilehistorical.org/)  
 
 
 ## Content Creation ##

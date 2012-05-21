@@ -23,3 +23,5 @@ A tour is a sort of meta-narrative, encompassing multiple stories. The basic com
 - Title
 - Description
 - List of existing stories, ordered by creator of tour
+
+Experienced Omeka users may wish to think of tours as flattened, simplified [exhibits](http://omeka.org/codex/Plugins/ExhibitBuilder). 

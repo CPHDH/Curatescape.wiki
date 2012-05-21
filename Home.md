@@ -4,4 +4,5 @@ The Mobile Historical initiative represents first steps toward developing best p
 ### What is Curatescape? ###
 Curatescape is the set of tools used in the Mobile Historical initiative, including a set of themes and plugins for the [Omeka CMS](http://omeka.org), as well as native client applications for Android and iOS devices.
 
+### How can I learn about specific projects or get involved? ###
 For more information about Curatescape and the Mobile Historical initiative, please visit [mobilehistorical.org](http://mobilehistorical.org/).

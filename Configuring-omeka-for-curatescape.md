@@ -63,9 +63,9 @@ Install the 'MobileHistorical' plugins via FTP into the themes directory. See: [
  - _do not_ check 'Add Link to Map on Items/Browse Navigation'
 
 ###Optional Supported Plugins###
-- **Simple Pages**
-- **Simple Vocab**
-- **Subject Browse**
+- Simple Pages
+- Simple Vocab
+- Subject Browse
 
 ###Unsupported Plugins with Known Conflicts###
 - Exhibit Builder

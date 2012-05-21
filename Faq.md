@@ -1,3 +1,5 @@
+[&larr;Wiki Home](https://github.com/CPHDH/MobileHistorical/wiki/)
+
 ### What is Curatescape?
 Curatescape is the set of tools used in the Mobile Historical initiative, including a set of themes and plugins for the [Omeka CMS](http://omeka.org), as well as native client applications for Android and iOS devices.
 

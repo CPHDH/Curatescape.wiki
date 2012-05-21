@@ -1,3 +1,5 @@
+[&larr;Wiki Home](https://github.com/CPHDH/MobileHistorical/wiki/) [&larr;Formatting Requirements](https://github.com/CPHDH/MobileHistorical/wiki/Formatting-requirements)
+
 If you use Handbrake to re-encode your source video for web streeaming, you may find it useful to create a project-specific preset. These are the current recommended settings:
 
 - Click “iphone & ipod touch preset” to use as base and edit the following…

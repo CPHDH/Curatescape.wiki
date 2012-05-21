@@ -1,3 +1,5 @@
+[&larr;Wiki Home](https://github.com/CPHDH/MobileHistorical/wiki/)
+
 ###Basic Server Requirements###
 For detailed server requirements, see: [Omeka server requirements (Omeka.org)](http://omeka.org/codex/Preparing_to_Install)
 

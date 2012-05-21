@@ -1,3 +1,5 @@
+[&larr;Wiki Home](https://github.com/CPHDH/MobileHistorical/wiki/)
+
 Due to the cross-platform nature of Curatescape, the content must be carefully composed to work properly in each context (multiple desktop and mobile browsers, different iOS and Android hardware and software versions, large variations in available bandwidth, etc). Please carefully review the Technical Requirements page to make sure your content meets basic compatibility standards. 
 
 ##Text##

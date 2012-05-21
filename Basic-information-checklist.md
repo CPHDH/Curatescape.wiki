@@ -29,9 +29,9 @@ _Use http://www.getlatlon.com/ to get the following information_
 
 ##App Identity##
 - App Name:
-- App Name on home screen (recommended 13 char. max)_<nowiki>- </nowiki>_:
+- App Name on home screen (recommended 13 char. max)_<nowiki>*</nowiki>_:
 
-_<nowiki>- Because text characters have different widths (including additional variations depending on capitalization), it is best to submit a few versions of different length. For example, while "CLEhistorical" (13 char. version of Cleveland Historical) fits on screen, "BMOREheritage" (13 char. version of Baltimore Heritage) does not fit, due to the relatively larger size of the capital case letters. In this case, iPhone and some Android devices will truncate the text to something like "BMOR...itage."</nowiki>_
+_<nowiki>*</nowiki> Because text characters have different widths (including additional variations depending on capitalization), it is best to submit a few versions of different length. For example, while "CLEhistorical" (13 char. version of Cleveland Historical) fits on screen, "BMOREheritage" (13 char. version of Baltimore Heritage) does not fit, due to the relatively larger size of the capital case letters. In this case, iPhone and some Android devices will truncate the text to something like "BMOR...itage."</nowiki>_
 
 ##Branding & Design information##
 _Note: Curatescape license includes customized  templates and logo for each project. Client may choose to provide alternative design assets at own expense._

@@ -6,6 +6,8 @@ Once you log into your site, click on Items >> Add New. You will see 4 tabs. Fil
 
 After saving, return to the item record and click the edit links next to each uploaded file. Follow the instructions to add file-level metadata. This metadata is used to create the captions and list views for each file.
 
+![Add an Item](http://mobilehistorical.clevelandhistory.org/files/2012/05/AddAnItem.png)
+
 ##Important Notes
 
 - Be sure to review the [[Formatting requirements]] to reduce errors and ensure maximum compatibility.

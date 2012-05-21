@@ -58,7 +58,7 @@ Install the 'MobileHistorical' plugins via FTP into the themes directory. See: [
 
  -  set your desired zoom level and coordinates
  -  set both width and height to 200px
- - ''do not'' check 'Add Link to Map on Items/Browse Navigation'
+ - _do not_ check 'Add Link to Map on Items/Browse Navigation'
 
 - Simple Pages
 

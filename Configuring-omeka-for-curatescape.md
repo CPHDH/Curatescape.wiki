@@ -11,7 +11,7 @@ The mobile client applications require Omeka to be installed and configured acco
 - In the field labeled 'Items Per Page (Public),' set the number so that all the items in your database are retrieved in one call. Make sure to add some room for growth. For example, if you expect to have 500 entries, set the number to 750. If you notice that your app or parts of the site (such as the map) are not retrieving all of your entries, check that this number is greater than the total of all your entries.
 
 ##Themes##
-Install the 'MobileHistorical' theme via FTP into the themes directory. See: [http://omeka.org/codex/Getting_Started_with_Themes Omeka.org: Getting Started with Themes]. Activate the theme in <code>/admin/themes/</code> and press the 'Configure' button to edit your theme settings. Follow the instructions under each field. See example screenshot: [mobileHistorical-theme-settings.png](http://mobilehistorical.org/files/2012/04/mobileHistorical-theme-settings.png). 
+Install the 'MobileHistorical' theme via FTP into the themes directory. See: [Getting Started with Themes (Omeka.org)](http://omeka.org/codex/Getting_Started_with_Themes Omeka.org). Activate the theme in <code>/admin/themes/</code> and press the 'Configure' button to edit your theme settings. Follow the instructions under each field. See example screenshot: [mobileHistorical-theme-settings.png](http://mobilehistorical.org/files/2012/04/mobileHistorical-theme-settings.png). 
 
 There are many settings to be configured in the MobileHistorical theme. Pay close attention to the description/instructions below each field. 
 

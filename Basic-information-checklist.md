@@ -1,4 +1,4 @@
-[&larr;Back to Wiki Home](../)
+[&larr;Wiki Home](https://github.com/CPHDH/MobileHistorical/wiki/)
 
 The following information must be submitted at initiation of project.
 

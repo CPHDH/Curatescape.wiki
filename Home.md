@@ -12,7 +12,7 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 
 Pages
 - [[Quickstart guide]]
--- [[Preliminary details]]
--- [[Server requirements]]
--- [[Installing Omeka]]
--- [[Configuring Omeka for Curatescape]]
+- [[Preliminary details]]
+- [[Server requirements]]
+- [[Installing Omeka]]
+- [[Configuring Omeka for Curatescape]]

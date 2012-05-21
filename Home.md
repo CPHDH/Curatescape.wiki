@@ -22,5 +22,5 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 
 ### Content Creation ###
 - [[Conceptual framework]]
-- [[Text and media file formatting]]
+- [[Formatting requirements]]
 - [[Adding content]]

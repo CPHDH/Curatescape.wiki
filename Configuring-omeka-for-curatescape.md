@@ -62,11 +62,8 @@ Install the 'MobileHistorical' plugins via FTP into the themes directory. See: [
  -  set both width and height to 200px
  - _do not_ check 'Add Link to Map on Items/Browse Navigation'
 
-- **Simple Pages**
-
- -  create a page called 'About' with the slug set to 'about'
-
 ###Optional Supported Plugins###
+- **Simple Pages**
 - **Simple Vocab**
 - **Subject Browse**
 

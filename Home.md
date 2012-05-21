@@ -26,5 +26,5 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 - [[Adding content]]
 
 ###Bug Reporting and Feature Requests###
-- [CPHDH/MobileHistorical/issues](https://github.com/CPHDH/MobileHistorical/issues) (GitHub account required)
+- [GitHub issue tracking](https://github.com/CPHDH/MobileHistorical/issues) (GitHub account required)
 - [DXY Solutions' Curatescape Trac](http://trac.dxysolutions.com/curatescape) (private account required; invitation-only)

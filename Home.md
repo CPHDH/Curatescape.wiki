@@ -16,6 +16,8 @@ As of Curatescape Version 1.0, client application source code is not publicly av
 ## Content Creation ##
 - [[Conceptual and organizational framework]]
 - [[Formatting requirements]]
+- [[Creating a story]]
+- [[Creating a tour]]
 
 
 ##Bug Reporting and Feature Requests##

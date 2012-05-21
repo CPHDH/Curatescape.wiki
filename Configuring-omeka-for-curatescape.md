@@ -1,3 +1,5 @@
+[&larr;Wiki Home](https://github.com/CPHDH/MobileHistorical/wiki/)
+
 The mobile client applications require Omeka to be installed and configured according to the following guide.
 
 ##Required Files##

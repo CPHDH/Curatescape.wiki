@@ -1,1 +1,0 @@
-For now, please visit [wiki.mobilehistorical.org](http://wiki.mobilehistorical.org/)

@@ -16,17 +16,12 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 ## Planning ##
 - [[Basic information checklist]]
 
-## Server infrastructure ##
+## Server setup ##
 - [[Server requirements]]
 - [[Installing Omeka]]
 - [[Configuring Omeka for Curatescape]] 
 
-## Content Creation ##
-- [[Conceptual framework]]
-- [[Formatting requirements]]
-- [[Adding content]]
-
-## Client Applications ##
+## Client applications setup ##
 
 ### Customizing the client apps ###
 - [[Configuring the Global Variables]]
@@ -35,6 +30,12 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 ### App Store deployments ###
 - [[App Store]]
 - [[Google Play]]
+
+
+## Content Creation ##
+- [[Conceptual framework]]
+- [[Formatting requirements]]
+- [[Adding content]]
 
 ## Case Studies ##
 - [[Storytelling]] (Cleveland Historical)

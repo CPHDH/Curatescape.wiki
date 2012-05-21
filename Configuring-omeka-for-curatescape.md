@@ -18,57 +18,57 @@ Install the 'MobileHistorical' theme via FTP into the themes directory. See: [Ge
 There are many settings to be configured in the MobileHistorical theme. Pay close attention to the description/instructions below each field. 
 
 ###Theme Settings###
-- Stealth Mode
-- Email
-- Phone
-- Address
-- Donate Button
-- Enable App Links
-- iOS App Store Links
-- Android Marketplace Links
-- Meta Keywords
-- About Text
-- Google Analytics (free account required)
-- Typekit (free or premium account required)
-- Add This (free account required)
-- Twitter username (free account required)
-- Twitter hashtag
-- Link color
-- Large Logo file
-- Medium Logo file
-- Tiny Logo file
-- Video Poster file
-- Take a Tour image
-- Follow the Conversation image
-- Background Image -- home
-- Background Image -- inner
-- Stealth Mode logo
-- Map pin
-- Apple Icon 114px
-- Custom CSS
+- **Stealth Mode**: creates a static informational page to use as the homepage while content is being developed. Logged in users may bypass this homepage. NOTE: internal item pages are still visible via direct access for testing purposes.
+- **Email**: displayed under contact info on stealth mode homepage
+- **Phone**: displayed under contact info on stealth mode homepage
+- **Address**: displayed under contact info on stealth mode homepage
+- **Donate Button**: displayed under on stealth mode homepage
+- **Enable App Links**: set to yes when both of the following links have been added
+- **iOS App Store Links**
+- **Android Marketplace Links**
+- **Meta Keywords**: SEO keywords
+- **About Text**: displayed on stealth mode homepage and serves as fallback if Twitter information is not available.
+- **Google Analytics** (free account required)
+- **Typekit** (free or premium account required)
+- **Add This** (free account required)
+- **Twitter username** (free account required)
+- **Twitter hashtag**: used to retrieve homepage Twitter "conversation" stream. NOTE: should match with the hashtag used for in-app sharing.
+- **Link color**: an HTML hexadecimal color code used to decorate links; supplied by Curatescape team
+- **Large Logo file**: file upload; supplied by Curatescape team
+- **Medium Logo file**: file upload; supplied by Curatescape team
+- **Tiny Logo file**: file upload; supplied by Curatescape team
+- **Video Poster file**: file upload; supplied by Curatescape team
+- **Take a Tour image**: file upload; supplied by Curatescape team
+- **Follow the Conversation image**: file upload; supplied by Curatescape team
+- **Background Image -- home**: file upload; supplied by Curatescape team
+- **Background Image -- inner**: file upload; supplied by Curatescape team
+- **Stealth Mode logo**: file upload; supplied by Curatescape team
+- **Map pin**: file upload; supplied by Curatescape team
+- **Apple Icon 114px**: a specially-formatted icon to display when iOS users choose to install the mobile website to their homescreen from mobile Safari.(optional)
+- **Custom CSS**: custom styles to use on website
 
 ##Plugins##
 Install the 'MobileHistorical' plugins via FTP into the themes directory. See: [Getting Started with Plugins (Omeka.org)] (http://omeka.org/codex/Getting_Started_with_Plugins ).
 
 ###Required Plugins and Settings###
-- Tour Builder
-- Mobile JSON
-- Image Tree
-- SendToAdminHeader
+- **Tour Builder**
+- **Mobile JSON**
+- **Image Tree**
+- **SendToAdminHeader**
 
-- Geolocation
+- **Geolocation**
 
  -  set your desired zoom level and coordinates
  -  set both width and height to 200px
  - _do not_ check 'Add Link to Map on Items/Browse Navigation'
 
-- Simple Pages
+- **Simple Pages**
 
  -  create a page called 'About' with the slug set to 'about'
 
 ###Optional Supported Plugins###
-- Simple Vocab
-- Subject Browse
+- **Simple Vocab**
+- **Subject Browse**
 
 ###Unsupported Plugins with Known Conflicts###
 - Exhibit Builder

@@ -10,7 +10,7 @@ After saving, return to the item record and click the edit links next to each up
 
 ##Important Notes
 
-- The first image you upload will be used as the representative thumbnail for the entry. This "first" status is based on whichever file finishes uploading first -- __not_ necessarily the first one you choose when uploading multiple files at once. Thus, it is recommended to upload a single representative image when initially saving the entry. After it is uploaded, you may always return to add more. While it is always possible to re-order files, the initial thumbnail is not changeable. _(This is a limitation of Omeka and may be changed at some point in the future.)_
+- The first image you upload will be used as the representative thumbnail for the entry. This "first" status is based on whichever file finishes uploading first -- _not_ necessarily the first one you choose when uploading multiple files at once. Thus, it is recommended to upload a single representative image when initially saving the entry. After it is uploaded, you may always return to add more. While it is always possible to re-order files, the initial thumbnail is not changeable. _(This is a limitation of Omeka and may be changed at some point in the future.)_
 - Be sure to review the [[Formatting requirements]] to reduce errors and ensure maximum compatibility.
 - Be sure to include at least one image file in each story. 
 - Be sure to add a map location to each story.

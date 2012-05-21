@@ -20,10 +20,6 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 - [[Installing Omeka]]
 - [[Configuring Omeka for Curatescape]] 
 
-### Customizing the Client Applications ###
-- [[Configuring the Global Variables]]
-- [[Customizing appearance (logos, branding, etc)]] 
-
 ### Content Creation ###
 - [[Conceptual framework]]
 - [[Formatting requirements]]
@@ -32,6 +28,14 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 ### Case Studies ###
 - [[Storytelling]]
 
-###Bug Reporting and Feature Requests###
+## Client Applications ##
+### Customizing the client apps ###
+- [[Configuring the Global Variables]]
+- [[Customizing appearance (logos, branding, etc)]] 
+### App Store deployments ###
+- [[App Store]]
+- [[Google Play]]
+
+##Bug Reporting and Feature Requests##
 - [GitHub issue tracking](https://github.com/CPHDH/MobileHistorical/issues) (GitHub account required)
 - [DXY Solutions' Curatescape Trac](http://trac.dxysolutions.com/curatescape) (private account required; invitation-only)

@@ -24,3 +24,7 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 - [[Conceptual framework]]
 - [[Formatting requirements]]
 - [[Adding content]]
+
+###Bug Reporting###
+- Public bug tracking and feature requests are currently listed on Github at [CPHDH/MobileHistorical/issues](https://github.com/CPHDH/MobileHistorical/issues)
+- Private staff issue tracking is available with an account at [DXY Solutions' Curatescape Trac](http://trac.dxysolutions.com/curatescape)

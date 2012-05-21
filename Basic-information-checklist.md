@@ -5,6 +5,7 @@ The following information must be submitted at initiation of project.
 
 - Project Name:
 - Website URL:
+- FTP credentials
 - Key Billing/Signing Authority Address:
 - Project Manager Address:
 - Project Manager Email:

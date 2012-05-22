@@ -48,7 +48,7 @@ _<nowiki>*</nowiki>Paint does not have an option for downsampling images but is 
 
 ####Suggested File Format####
 
--JPG
+- JPG
 
 ####Suggested Settings for Mobile Viewing####
 

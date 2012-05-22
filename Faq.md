@@ -9,5 +9,8 @@ The Mobile Historical initiative is an NEH-funded project aiming to develop best
 ### How can I learn about specific projects or get involved?
 For more information about Curatescape and the Mobile Historical initiative, please visit [mobilehistorical.org](http://mobilehistorical.org/).
 
-### What is this wiki for?
+### What is this wiki for then?
 The wiki is for technical documentation, issue tracking, and user guides that may be of use to existing developers, designers and participants within the Mobile Historical project. 
+
+### How do I request a feature or submit a bug report?
+Please create a Github account and use the Issues tracker at [github.com/CPHDH/MobileHistorical/issues](https://github.com/CPHDH/MobileHistorical/issues). 

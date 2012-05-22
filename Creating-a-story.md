@@ -1,4 +1,4 @@
-[&larr;Wiki Home](https://github.com/CPHDH/MobileHistorical/wiki/)
+[&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/)
 
 Creating a story is as simple as uploading a traditional item in Omeka. In fact, it may be a bit easier. In Curatescape v. 1.0, the SendToAdminHeader plugin relabels and simplifies the item entry process, using plain language descriptions for each step.  
 

@@ -1,4 +1,4 @@
-[&larr;Wiki Home](https://github.com/CPHDH/MobileHistorical/wiki/)
+[&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/)
 
 To create a tour, simply log into your site and go the the `/admin/` dashboard area. At the bottom of the page will be a link to "Add a Tour." After clicking the link, you will be presented with a simple entry form.
 

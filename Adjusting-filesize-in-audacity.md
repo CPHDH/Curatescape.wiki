@@ -1,4 +1,4 @@
-[&larr;Wiki Home](https://github.com/CPHDH/MobileHistorical/wiki/) [&larr;Formatting Requirements](https://github.com/CPHDH/MobileHistorical/wiki/Formatting-requirements)
+[&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/) [&larr;Formatting Requirements](https://github.com/CPHDH/Curatescape/wiki/Formatting-requirements)
 
 -  If, after exporting an MP3 file, the file is larger than 1 MB, adjust the quality to lower the size
 

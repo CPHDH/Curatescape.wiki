@@ -1,4 +1,4 @@
-[&larr;Wiki Home](https://github.com/CPHDH/MobileHistorical/wiki/)
+[&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/)
 
 Curatescape organizes narratives into story objects, which can be referenced in multiple tours.
 

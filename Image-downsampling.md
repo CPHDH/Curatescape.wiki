@@ -1,4 +1,4 @@
-[&larr;Wiki Home](https://github.com/CPHDH/MobileHistorical/wiki/) [&larr;Formatting Requirements](https://github.com/CPHDH/MobileHistorical/wiki/Formatting-requirements)
+[&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/) [&larr;Formatting Requirements](https://github.com/CPHDH/Curatescape/wiki/Formatting-requirements)
 
 It is usually best to reduce the dimensions of the image before lowering the resolution.
 

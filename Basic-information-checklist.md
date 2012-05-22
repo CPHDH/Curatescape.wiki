@@ -1,4 +1,4 @@
-[&larr;Wiki Home](https://github.com/CPHDH/MobileHistorical/wiki/)
+[&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/)
 
 The following information must be submitted at initiation of project.
 

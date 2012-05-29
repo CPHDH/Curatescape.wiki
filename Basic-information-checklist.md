@@ -39,7 +39,6 @@ _<nowiki>*</nowiki> Because text characters have different widths (including add
 ##Branding & Design information##
 _Note Curatescape license includes customized  templates and logo for each project. Client may choose to provide alternative design assets at own expense._
 - Preferred color scheme
-- Local landmark, icon or skyline example
 - Required logos (e.g. for sponsoring organizations; please include URL)
 
 ##Analytics, tracking, & external services##

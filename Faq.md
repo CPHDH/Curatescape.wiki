@@ -4,7 +4,7 @@
 Curatescape is the set of tools used in the Mobile Historical initiative, including a set of themes and plugins for the [Omeka CMS](http://omeka.org), and native client applications for Android and iOS devices.
 
 ### What is the Mobile Historical Initiative?
-The Mobile Historical initiative is an NEH-funded project aiming to develop best practices in curating landscapes and collections within the intellectual framework of the humanities and social sciencs using low-cost, hosted, and open-source mobile curation and publishing tools.
+The Mobile Historical initiative is an NEH-funded project aiming to develop best practices and intellectual frameworks for curating landscapes and collections within the humanities and social sciencs using low-cost and open-source mobile curation and publishing tools.
 
 ### How can I learn about specific projects or get involved?
 For more information about Curatescape and the Mobile Historical initiative, please visit [curatescape.org](http://Curatescape.org/).

@@ -43,7 +43,6 @@ There are many settings to be configured in the MobileHistorical theme. Pay clos
 - **Background Image -- home**: file upload; supplied by Curatescape team
 - **Background Image -- inner**: file upload; supplied by Curatescape team
 - **Stealth Mode logo**: file upload; supplied by Curatescape team
-- **Map pin**: file upload; supplied by Curatescape team
 - **Apple Icon 114px**: a specially-formatted icon to display when iOS users choose to install the mobile website to their homescreen from mobile Safari.(optional)
 - **Custom CSS**: custom styles to use on website
 

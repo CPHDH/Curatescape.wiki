@@ -80,13 +80,14 @@ _It is recommended to name files prior to upload according to the example: siten
 
 ####Required File Format####
 
-- H.264 encoding
-- MP4 file format
+- H.264 video encoding
+- AAC audio encoding
+- M4V file format
 
 ####Suggested Settings for Mobile Streaming####
 
 - Target size: 5Mb maximum
-- Target bitrate (total): 400Kbps maximum
+- Target bitrate (total): 700Kbps maximum
 - Dimensions: 480px wide (height will depend on original aspect ratio)
 
 See also: [[creating Handbrake presets]]

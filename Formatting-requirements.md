@@ -82,7 +82,7 @@ _It is recommended to name files prior to upload according to the example: siten
 
 - H.264 video encoding
 - AAC audio encoding
-- M4V file format
+- MP4 file format
 
 ####Suggested Settings for Mobile Streaming####
 

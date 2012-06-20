@@ -3,12 +3,14 @@
 If you use Handbrake to re-encode your source video for web streaming, you may find it useful to create a project-specific preset. 
 
 ####Import presets####
-You may choose to skip the process below and instead download and import the 'Curatescape' preset file: [HB_Export-curatescape.plist](http://curatescape.org/assets/HB_Export-curatescape.plist). 
+You may choose to skip the manual process below and instead download and import the 'Curatescape' preset file: [HB_Export-curatescape.plist](http://curatescape.org/assets/HB_Export-curatescape.plist). 
+![example screenshot](http://curatescape.org/assets/HB_add-preset.png)
 - Use the preset import feature in Handbrake to import the file
 - Open a video file and apply the imported preset. It will be called 'Curatescape(import)'.
-- Click the 'New Preset' button to create a new preset. Call this one 'Curatescape' and set the custom picture settings to 480 wide, leaving the height blank.
+- Click the 'New Preset' button to create a new preset. Call this one 'Curatescape' and set the custom picture settings to 480 wide, leaving the height blank. (See [example screenshot](http://curatescape.org/assets/HB_add-preset.png) above)
 - Save the new 'Curatescape' preset
 - Delete the old 'Curatescape(import)' preset.
+
 
 ####Manually create presets####
 These are the current recommended settings:

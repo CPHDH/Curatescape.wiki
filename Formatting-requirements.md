@@ -74,7 +74,7 @@ _It is recommended to name files prior to upload according to the example: siten
 
 ##Video##
 
-####Suggested Video Encoding Tools#### 
+####Suggested Video Encoding Tools####
 
 - [Handbrake](http://handbrake.fr/ ) ([[creating Handbrake presets]])
 
@@ -87,7 +87,7 @@ _It is recommended to name files prior to upload according to the example: siten
 ####Suggested Settings for Mobile Streaming####
 
 - Target size: 5Mb maximum
-- Target bitrate (total): 700Kbps maximum
+- Target bitrate: 500Kbps maximum
 - Dimensions: 480px wide (height will depend on original aspect ratio)
 
 See also: [[creating Handbrake presets]]

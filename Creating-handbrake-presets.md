@@ -6,12 +6,12 @@ If you use Handbrake to re-encode your source video for web streaming, you may f
 You may choose to skip the manual process below and instead download and import the 'Curatescape' preset file: [HB_Export-curatescape.plist](http://curatescape.org/assets/HB_Export-curatescape.plist). 
 ![example screenshot](http://curatescape.org/assets/HB_add-preset.png)
 - Use the preset import feature in Handbrake to import the file: [HB_Export-curatescape.plist](http://curatescape.org/assets/HB_Export-curatescape.plist)
-- The new preset will be called 'Curatescape(import)'.
+- The new preset will be called '(import)Curatescape'.
 - If you are using Handbrake version 0.9.6 for Mac, you may need to do the following additional steps to set the correct dimensions: 
- - Open a video file and apply the 'Curatescape (import)' preset by clicking on it in the preset sidebar.
+ - Open a video file and apply the '(import)Curatescape' preset by clicking on it in the preset sidebar.
  - Click the 'New Preset' button to create a new preset based on the current settings (the preset you just imported). Call this one 'Curatescape' and set the custom picture settings to 480 wide, leaving the height blank. (See [example screenshot](http://curatescape.org/assets/HB_add-preset.png) above)
  - Save the new 'Curatescape' preset
- - Delete the old 'Curatescape(import)' preset.
+ - Delete the old '(import)Curatescape' preset.
 
 
 ####Manually create presets####

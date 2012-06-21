@@ -5,3 +5,8 @@ For detailed server requirements, see: [Omeka server requirements (Omeka.org)](h
 
 ###Overview###
 To sum it up, what you need is known as a LAMP server (basically, any server with Linux, Apache, MySQL, and PHP). This is the industry standard so it will be the default choice for almost every commercial hosting provider. The amount of storage needed depends on how big you imagine your project will be. To give a concrete example,  the [Cleveland Historical project](http://clevelandhistorical.org), with 300+ entries (each including images and often streaming media), takes up about 20 GB of disk space. That same project uses a max. of 50 GB of bandwidth per month, while generating about 10K page views (our hosting account provides for 2400 GB per month so we have room to grow about 50x larger). Most hosting providers will give you the option to add more storage or bandwidth later if you outgrow the defaults.
+
+###Choosing a host###
+Some hosting companies are definitely better than others when it comes to running Omeka. You can find a list of recommended hosts at [omeka.org/codex/Hosting_Suggestions](http://omeka.org/codex/Hosting_Suggestions)
+
+While Curatescape does not endorse one company over another, we can tell you that we use Webfaction for many of our projects and have had a good experience. Here is an affiliate link if you would like to sign up with them: [Webfaction affiliate link](http://www.webfaction.com?affiliate=mhistadmin).

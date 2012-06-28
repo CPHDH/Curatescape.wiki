@@ -42,7 +42,7 @@ _Note Curatescape license includes customized  templates and logo for each proje
 
 ##Analytics, tracking, & external services##
 _The following are optional_
-- Google Analytics Property ID (e.g. UA-XXXXXXX-XX)
-- Add This PubID (e.g. ra-1e12c123456b1234)
-- Bit.ly account and API key (cannot be added post-launch)
-- Typekit ID (e.g. ggy1fzg)
+- [Bit.ly](https://bitly.com/) account and API key (cannot be added post-launch)
+- [Google Analytics](http://www.google.com/analytics/) Property ID (e.g. UA-XXXXXXX-XX)
+- [AddThis](http://www.addthis.com/) PubID (e.g. ra-1e12c123456b1234)
+- [Typekit](https://typekit.com/) ID (e.g. ggy1fzg)

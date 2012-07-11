@@ -11,4 +11,4 @@ Some hosting companies are definitely better than others when it comes to runnin
 
 While Curatescape does not endorse one company over another, we can tell you that we use Webfaction for many of our projects and have had a good experience. Here is an affiliate link if you would like to sign up with them: [Webfaction affiliate link](http://www.webfaction.com?affiliate=mhistadmin).
 
-_Some users have reported that Network Solutions requires a comparatively more expensive VPS service in order to install Omeka. Thus, we do not recommend using Network Solutions for most use cases._
+_Some users have reported that Network Solutions requires a comparatively more expensive VPS service in order to properly run Omeka. Thus, we do not recommend using Network Solutions for most use cases._

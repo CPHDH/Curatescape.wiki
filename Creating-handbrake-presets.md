@@ -3,9 +3,9 @@
 If you use Handbrake to re-encode your source video for web streaming, you may find it useful to create a project-specific preset. 
 
 ####Import presets####
-You may choose to skip the manual process below and instead download and import the 'Curatescape' preset file: [HB_Export-curatescape.plist](http://curatescape.org/assets/HB_Export-curatescape.plist). 
+You may choose to skip the manual process below and instead download and import the 'Curatescape' preset file: [HB_Export_curatescapeV2.plist](http://curatescape.org/assets/HB_Export_curatescapeV2.plist). 
 ![example screenshot](http://curatescape.org/assets/HB_add-preset.png)
-- Use the preset import feature in Handbrake to import the file: [HB_Export-curatescape.plist](http://curatescape.org/assets/HB_Export-curatescape.plist)
+- Use the preset import feature in Handbrake to import the file: [HB_Export_curatescapeV2.plist](http://curatescape.org/assets/HB_Export_curatescapeV2.plist)
 - The new preset will be called '(import)Curatescape'.
 - If you are using Handbrake version 0.9.6 for Mac, you may need to do the following additional steps to set the correct dimensions: 
  - Open a video file and apply the '(import)Curatescape' preset by clicking on it in the preset sidebar.
@@ -23,8 +23,11 @@ These are the current recommended settings:
 - Target Bitrate (Mb): 500
 - Bitrate (audio): 80 kbps
 - Codec (audio): AAC (faac), mono
-Set all advanced options to 'Default'
+Set all advanced options to 'Default' except for "Reference Frames," which can be set to 4.
 - Click on “picture settings” and change the width to 480, preserving the aspect ratio and setting “anamorphic” to “none”
 - Save these settings as a new preset, e.g. “Curatescape,” by clicking the + button and choosing the custom size setting before pressing OK (set the width to 480 and leave the height blank)
 
 _Note that in some cases (such as with legacy videos created with a non-widescreen aspect ratio), the picture settings will need to be manually tweaked. Always play the video to test before posting._
+
+####Video Walkthrough####
+Here's a nice video walkthrough containing most of what you need to know: [Handbrake » Web Optimize Video » Settings](http://youtu.be/KNW3CScsTxQ)

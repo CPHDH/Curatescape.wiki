@@ -23,7 +23,7 @@ These are the current recommended settings:
 - Target Bitrate (Mb): 500
 - Bitrate (audio): 80 kbps
 - Codec (audio): AAC (faac), mono
-Set all advanced options to 'Default' except for "Reference Frames," which can be set to 4.
+- Set all advanced options to 'Default' except for "Reference Frames," which can be set to 4.
 - Click on “picture settings” and change the width to 480, preserving the aspect ratio and setting “anamorphic” to “none”
 - Save these settings as a new preset, e.g. “Curatescape,” by clicking the + button and choosing the custom size setting before pressing OK (set the width to 480 and leave the height blank)
 

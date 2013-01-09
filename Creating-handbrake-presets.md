@@ -30,4 +30,4 @@ These are the current recommended settings:
 _Note that in some cases (such as with legacy videos created with a non-widescreen aspect ratio), the picture settings will need to be manually tweaked. Always play the video to test before posting._
 
 ####Video Walkthrough####
-Here's a nice video walkthrough containing most of what you need to know: [Handbrake » Web Optimize Video » Settings](http://youtu.be/KNW3CScsTxQ)
+Here's a nice video walkthrough containing most of what you need to know: ["YouTube: Handbrake » Web Optimize Video » Settings"](http://youtu.be/KNW3CScsTxQ).

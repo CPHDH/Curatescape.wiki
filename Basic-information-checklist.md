@@ -24,7 +24,7 @@ The following information must be submitted at initiation of project.
 - Mailing Address
 
 ##Location##
-_Use [www.getlatlon.com](http//www.getlatlon.com/) to get the following information_
+_Use [www.getlatlon.com](http://www.getlatlon.com/) to get the following information_
 - Latitude
 - Longitude
 - Zoom level

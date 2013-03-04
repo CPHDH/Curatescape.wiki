@@ -24,7 +24,7 @@ The following information must be submitted at initiation of project.
 - Mailing Address
 
 ##Location##
-_Use [www.getlatlon.com](http://www.getlatlon.com/) to get the following information_
+_See example screenshot at [bit.ly/get_lat_lon](http://bit.ly/get_lat_lon) to get the following information using Google Maps_
 - Latitude
 - Longitude
 - Zoom level

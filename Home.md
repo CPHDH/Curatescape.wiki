@@ -22,7 +22,7 @@ As of Curatescape Version 1.0, client application source code is not publicly av
 
 ##Bug Reporting and Feature Requests##
 - [GitHub issue tracking](https://github.com/CPHDH/Curatescape/issues) (GitHub account required)
-- [DXY Solutions' Curatescape Trac](http://trac.dxysolutions.com/curatescape) (private account required; invitation-only)
+- [DXY Solutions bug tracking](https://dxyportal.ontimenow.com/login.aspx) (private account required; invitation-only)
 
 ##Frequently Asked Questions##
 - [[FAQ]]

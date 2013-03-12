@@ -13,8 +13,6 @@ The following information must be submitted at initiation of project.
 - Project Copyright holder(s)
 
 ##Social Media##
-- Facebook Page
-- Twitter account
 - Twitter #hashtag
 
 ##Public Contact info##
@@ -39,6 +37,12 @@ _<nowiki>*</nowiki> Because text characters have different widths (including add
 _Note Curatescape license includes customized  templates and logo for each project. Client may choose to provide alternative design assets at own expense._
 - Preferred color scheme
 - Required logos (e.g. for sponsoring organizations; please include URL)
+
+##App Store Description (edit or replace the example below)##
+Brought to you by [xxx], [xxx] is a free app that puts [xxx] history at your fingertips. Explore unique historic places and take self-guided walking tours. Find interesting people, places and events in [xxx] history. With a growing list of interpretive stories, each point on the interactive GPS-enabled map includes historical information about the location, along with historic images from archival collections and historical publications. You can find more information about [xxx] history by visiting the project website at [xxx]
+
+##App Store tags##
+- comma-separated list of keywords, up to 10
 
 ##Analytics, tracking, & external services##
 _The following are optional_

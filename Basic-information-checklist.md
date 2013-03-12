@@ -38,7 +38,9 @@ _Note Curatescape license includes customized  templates and logo for each proje
 - Preferred color scheme
 - Required logos (e.g. for sponsoring organizations; please include URL)
 
-##App Store Description (edit or replace the example below)##
+##App Store Description##
+_edit or replace the example below:_ 
+
 Brought to you by [xxx], [xxx] is a free app that puts [xxx] history at your fingertips. Explore unique historic places and take self-guided walking tours. Find interesting people, places and events in [xxx] history. With a growing list of interpretive stories, each point on the interactive GPS-enabled map includes historical information about the location, along with historic images from archival collections and historical publications. You can find more information about [xxx] history by visiting the project website at [xxx]
 
 ##App Store tags##

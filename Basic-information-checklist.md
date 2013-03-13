@@ -1,6 +1,6 @@
 [&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/)
 
-The following information must be submitted at initiation of project.
+The following information must be submitted at initiation of project. [Download as Word file (.docx)](http://cl.ly/0G3g1v2M2H1D)
 
 
 ##General##

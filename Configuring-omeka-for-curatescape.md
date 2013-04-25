@@ -4,7 +4,7 @@ The mobile client applications require Omeka to be installed and configured acco
 
 ##Required Files##
 - Omeka: [download from omeka.org](http://omeka.org )
-- MobileHistorical files: [download from Github](https://github.com/CPHDH/Curatescape)
+- Curatescape files: [download from Github](https://github.com/CPHDH/Curatescape)
 
 ##Site Settings##
 - Complete all site settings listed under <code>/admin/settings</code> that do not already have a default value.

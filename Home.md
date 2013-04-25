@@ -5,7 +5,6 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 
 ## Server setup ##
 - [[Server requirements]]
-- [[Installing Omeka]]
 - [[Configuring Omeka for Curatescape]] 
 
 ## Client applications setup ##

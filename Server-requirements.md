@@ -1,4 +1,4 @@
-[&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/)
+[&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/). Please note that at present, Curatescape is not compatible with hosted/paid [omeka.net](http://omeka.net/) accounts. You need to use a server with FTP access to install the MobileHistorical software.
 
 ###Basic Server Requirements###
 For detailed server requirements, see: [Omeka server requirements (Omeka.org)](http://omeka.org/codex/Preparing_to_Install)

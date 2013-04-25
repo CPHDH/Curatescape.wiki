@@ -1,6 +1,6 @@
 [&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/)
 
-The following information must be submitted at initiation of project. [Download as Word file (.docx)](http://cl.ly/0G3g1v2M2H1D)
+The following information must be submitted at initiation of project. [Download as text file (.rtf)](http://cl.ly/180q25140i21)
 
 
 ##General##
@@ -22,7 +22,7 @@ The following information must be submitted at initiation of project. [Download 
 - Mailing Address
 
 ##Location##
-_See example screenshot at [bit.ly/get_lat_lon](http://bit.ly/get_lat_lon) to get the following information using Google Maps_
+_Visit [www.latlong.net](http://www.latlong.net/) to get the following information using Google Maps_
 - Latitude
 - Longitude
 - Zoom level

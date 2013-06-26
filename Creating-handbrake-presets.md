@@ -18,7 +18,7 @@ You may choose to skip the manual process below and instead download and import 
 These are the current recommended settings:
 
 - Check the “Web Optimized” checkbox
-- Format: MP4
+- Format: M4V
 - Codec (video): H.264 (x264)
 - Target Bitrate (Mb): 500
 - Bitrate (audio): 80 kbps

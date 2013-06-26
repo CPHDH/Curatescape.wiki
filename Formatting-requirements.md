@@ -7,7 +7,7 @@ Due to the cross-platform nature of Curatescape, the content must be carefully c
 ####Text Formatting####
 
 - Plain Text (as opposed to HTML) is required.
-- The following text and "smart" punctuation characters cause errors, particularly in the file captions, and should be avoided:
+- MOBILE HISTORICAL THEME ONLY: The following text and "smart" punctuation characters cause errors, particularly in the file captions, and should be avoided:
 
  - curly (or "smart") quotes
  - curly (or "smart") apostrophes
@@ -82,7 +82,7 @@ _It is recommended to name files prior to upload according to the example: siten
 
 - H.264 video encoding
 - AAC audio encoding
-- MP4 file format
+- M4V file extension
 
 ####Suggested Settings for Mobile Streaming####
 

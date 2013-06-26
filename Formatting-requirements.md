@@ -81,7 +81,10 @@ _It is recommended to name files prior to upload according to the example: siten
 ####Required File Format####
 
 - H.264 video encoding
-- AAC audio encoding
+- Dual track audio encoding:
+-- AAC (Core Audio)
+-- AC3 (ffmpeg)
+- MP4 file format
 - M4V file extension
 
 ####Suggested Settings for Mobile Streaming####

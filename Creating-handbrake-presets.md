@@ -3,9 +3,9 @@
 If you use Handbrake to re-encode your source video for web streaming, you may find it useful to create a project-specific preset. 
 
 ####Import presets####
-You may choose to skip the manual process below and instead download and import the 'Curatescape' preset file: [HB_Export_curatescapeV2.plist](http://curatescape.org/assets/HB_Export_curatescapeV2.plist). 
+You may choose to skip the manual process below and instead download and import the 'Curatescape' preset file: [HB_Export_Curatescape.plist](http://cl.ly/2J390c1f0o1h). 
 ![example screenshot](http://curatescape.org/assets/HB_add-preset.png)
-- Use the preset import feature in Handbrake to import the file: [HB_Export_curatescapeV2.plist](http://curatescape.org/assets/HB_Export_curatescapeV2.plist)
+- Use the preset import feature in Handbrake to import the file: [HB_Export_Curatescape.plist](http://cl.ly/2J390c1f0o1h)
 - The new preset will be called '(import)Curatescape'.
 - If you are using Handbrake version 0.9.6 for Mac, you may need to do the following additional steps to set the correct dimensions: 
  - Open a video file and apply the '(import)Curatescape' preset by clicking on it in the preset sidebar.
@@ -18,7 +18,8 @@ You may choose to skip the manual process below and instead download and import 
 These are the current recommended settings:
 
 - Check the “Web Optimized” checkbox
-- Format: M4V
+- File Format: MP4
+- File Extension: M4V
 - Codec (video): H.264 (x264)
 - Target Bitrate (Mb): 500
 - Bitrate (audio): 80 kbps

@@ -82,8 +82,8 @@ _It is recommended to name files prior to upload according to the example: siten
 
 - H.264 video encoding
 - Dual track audio encoding:
--- AAC (Core Audio)
--- AC3 (ffmpeg)
+ - AAC (Core Audio)
+ - AC3 (ffmpeg)
 - MP4 file format
 - M4V file extension
 

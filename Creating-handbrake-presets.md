@@ -22,8 +22,9 @@ These are the current recommended settings:
 - File Extension: M4V
 - Codec (video): H.264 (x264)
 - Target Bitrate (Mb): 500
-- Bitrate (audio): 80 kbps
-- Codec (audio): AAC (faac), mono
+- Bitrate (audio, all tracks): 80 kbps
+- Codec (audio, first track): AC3 (ffmpeg), mono
+- Codec (audio, second track): AAC (faac), mono
 - Set all advanced options to 'Default' except for "Reference Frames," which can be set to 4.
 - Click on “picture settings” and change the width to 480, preserving the aspect ratio and setting “anamorphic” to “none”
 - Save these settings as a new preset, e.g. “Curatescape,” by clicking the + button and choosing the custom size setting before pressing OK (set the width to 480 and leave the height blank)

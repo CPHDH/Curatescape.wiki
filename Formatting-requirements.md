@@ -32,7 +32,7 @@ For the time being, it is recommended that users compose content directly into t
 - [TextWrangler](http://www.barebones.com/products/textwrangler/ ) for Mac
 - [NotePad++](http://notepad-plus-plus.org/ ) for Windows/Linux. 
 
-_As of MobileHistorical v. 1.0, citations are embedded within media captions (as opposed to being in a structured field)_
+_As of MobileHistorical v. 1.0, media file citations are embedded within media captions (as opposed to being in a structured field)_
 
 ##Images##
 
@@ -53,7 +53,7 @@ _<nowiki>*</nowiki>Paint does not have an option for downsampling images but is 
 ####Suggested Settings for Mobile Viewing####
 
 - Filesize: 40Kb to 200Kb
-- Dimensions: 800px on longest side
+- Dimensions: 1,000px on longest side
 - Resolution: will vary between images (see [[Image Downsampling]])
 
 _It is recommended to name files prior to upload according to the example: sitename-source-imagetitle.jpg_

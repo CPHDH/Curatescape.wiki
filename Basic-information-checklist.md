@@ -44,7 +44,7 @@ _edit or replace the example below:_
 Brought to you by [xxx], [xxx] is a free app that puts [xxx] history at your fingertips. Explore unique historic places and take self-guided walking tours. Find interesting people, places and events in [xxx] history. With a growing list of interpretive stories, each point on the interactive GPS-enabled map includes historical information about the location, along with historic images from archival collections and historical publications. You can find more information about [xxx] history by visiting the project website at [xxx]
 
 ##App Store tags##
-- comma-separated list of keywords, up to 10
+- comma-separated list of keywords, up to 10 terms (100 character limit total)
 
 ##Analytics, tracking, & external services##
 _The following are optional_

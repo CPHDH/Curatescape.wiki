@@ -2,17 +2,20 @@ Paid Curatescape projects include customized logo and site design based on the c
 
 While the default "speech bubble" branding and default Curatescape theme are included within your license agreement, other customizations may require you to hire an outside developer or designer. In so doing, please keep in mind the following considerations:
 
-### Compatibility
+##Compatibility
+
+### Plugins
 For compatibility with the licensed native apps, every Curatescape site must include following plugins: MobileJSON, Image Tree, Geolocation and TourBuilder. As long as those plugins are activated and functional, designers/developers may alter Omeka's display or functionality however they like.
 
+### JSON Output
 For full compatibility, the custom MobileJSON output for each section of the site must be accessible by the client applications.
 - Item (browse): [example](http://clevelandhistorical.org/items/browse?output=mobile-json)
 - Item (view): [example](http://clevelandhistorical.org/items/show/88?output=mobile-json)
 - Tours (browse): [example](http://clevelandhistorical.org/tour-builder/tours/browse?output=mobile-json)
 - Tour (view): [example](http://clevelandhistorical.org/tour-builder/tours/show/id/7?output=mobile-json)
 
-### Design
+## Design
 Master files for custom icons and logos must be sent to Curatescape project manager in a vector format for implementation in native client apps.
 
-### Cost 
+## Cost 
 Like any website design or development, the cost of customizing a Curatescape site will vary greatly according to the quality and experience of the designer, as well as your location and the scope of your requirements.

@@ -17,13 +17,4 @@ Please create a Github account and use the Issues tracker at [github.com/CPHDH/C
 
 
 ### Can I create a Curatescape project with my own design and/or branding?
-Yes. While paid Curatescape projects include some customizable elements, some organizations or individuals may wish to create their own look from scratch. Please keep the following in mind:
-
-> #### Compatibility
-> For compatibility with the native apps, every Curatescape site must include following plugins: MobileJSON, Image Tree, Geolocation and TourBuilder. As long as those plugins are activated and functional, designers/developers may alter Omeka's display or functionality however they like.
-
-> #### Design
-> Master files for custom icons and logos must be sent to Curatescape project manager in a vector format for implementation in native client apps.
-
-> #### Cost
-> Like any website design or development, the cost of customizing a Curatescape site will vary greatly according to the quality and experience of the designer, as well as your location and the scope of your requirements.
+Yes. While paid Curatescape projects include some customizable elements, licensing organizations and individuals may wish to create their own look from scratch. Please review [[Custom logo and theme design]] for details compatibility requirements and other considerations.

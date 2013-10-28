@@ -23,7 +23,7 @@ After the above steps have been completed, the project's visual design elements 
 While this step is completed, you may begin creating content.
 
 ##Content Creation phase
-Please review the [Content Creation guidelines](https://github.com/CPHDH/Curatescape/wiki#content-creation) for specific details about content creation. In order for your app to be created, tested, and submitted to the app stores, we ask licensees to meet the following minimum content requirements in addition to all the steps completed above:
+Please review the [Content Creation guidelines](https://github.com/CPHDH/Curatescape/wiki#content-creation) for specific details about content creation. In order to thoroughly test your app and prepare it for submission and deployment, we ask licensees to meet the following minimum content requirements in addition to completing all the steps listed above:
 - at least 10 public items, each containing at least one image
 - at least 1 public tour, each containing at least one public item
 

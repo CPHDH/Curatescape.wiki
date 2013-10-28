@@ -8,10 +8,9 @@ Each licensee should use the following roadmap to get from project initiation to
 - obtain a domain name
 - install/configure Omeka and Curatescape tools\**
 - configure your web host account settings (if applicable) and domain name records so that your domain points to your Omeka installation
-- submit [[Basic information checklist]]
+- submit completed [[Basic information checklist]]
 
 \* _Your service agreement may include hosting. If not, we recommend [Webfaction](http://www.webfaction.com/?affiliate=mhistadmin "Webfaction (affiliate link)")._
-
 \** _If your service agreement includes hosting, we will install/configure Omeka and Curatescape tools._
 
 ##Design phase

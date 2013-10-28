@@ -9,10 +9,10 @@ For compatibility with the licensed native apps, every Curatescape site must inc
 
 ### JSON Output
 For full compatibility, the custom MobileJSON output for each section of the site must be accessible by the client applications.
-- Item (browse): [example](http://clevelandhistorical.org/items/browse?output=mobile-json) | items: id, title, latitude, longitude
-- Item (show): [example](http://clevelandhistorical.org/items/show/88?output=mobile-json) | item: id, title, description, creator, source, date | files: fullsize url, thumbnail url, id, size, mime type, title, description, source
-- Tours (browse): [example](http://clevelandhistorical.org/tour-builder/tours/browse?output=mobile-json) | tours: id, title
-- Tour (show): [example](http://clevelandhistorical.org/tour-builder/tours/show/id/7?output=mobile-json) | tour: id, title, description | items: id, title, latitude, longitude
+- Item (browse): [example](http://clevelandhistorical.org/items/browse?output=mobile-json) | `items: id, title, latitude, longitude`
+- Item (show): [example](http://clevelandhistorical.org/items/show/88?output=mobile-json) | `item: id, title, description, creator, source, date` | `files: fullsize url, thumbnail url, id, size, mime type, title, description, source`
+- Tours (browse): [example](http://clevelandhistorical.org/tour-builder/tours/browse?output=mobile-json) | `tours: id, title`
+- Tour (show): [example](http://clevelandhistorical.org/tour-builder/tours/show/id/7?output=mobile-json) | `tour: id, title, description` | `items: id, title, latitude, longitude`
 
 ## Design
 Master files for custom icons and logos must be sent to Curatescape project manager in a vector format for implementation in native client apps.

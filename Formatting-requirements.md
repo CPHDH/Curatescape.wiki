@@ -7,13 +7,6 @@ Due to the cross-platform nature of Curatescape, the content must be carefully c
 ####Text Formatting####
 
 - Plain Text (as opposed to HTML) is required.
-- MOBILE HISTORICAL THEME ONLY: The following text and "smart" punctuation characters cause errors, particularly in the file captions, and should be avoided:
-
- - curly (or "smart") quotes
- - curly (or "smart") apostrophes
- - em dashes
- - en dashes
- - square brackets
 
 __Warning:__ Copy-pasting text from rich text editors or word processors like Microsoft Office or OpenOffice/LibreOffice _will_ cause problems, not just with Omeka, but with most web-based content management systems. Word processors were designed and evolved over time to meet print publishing needs, but include hidden code that is generally not compatible with web standards.
 

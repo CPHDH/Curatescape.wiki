@@ -1,0 +1,25 @@
+Each licensee should use the following roadmap to get from project initiation to project launch.
+
+##Initiation
+- submit signed contract
+- obtain web hosting\*
+- obtain a domain name
+- install/configure Omeka and Curatescape tools\**
+- configure your web host account settings (if applicable) and domain name records so that your domain points to your Omeka installation
+- submit [[Basic information checklist]]
+
+\* _Your service agreement may include hosting. If not, we recommend [Webfaction](http://www.webfaction.com/?affiliate=mhistadmin "Webfaction (affiliate link)")._
+\** _If your service agreement includes hosting, we will install/configure Omeka and Curatescape tools._
+
+##Design
+After the above steps have been completed, the project's visual design elements will be created. Unless you are pursuing [[Custom logo and theme design]], this process will be completed by Curatescape team, who will be in contact as needed. Generally, we require the following information, which should be collected via the [[Basic information checklist]]:
+- high-resolution vector logos for any sponsoring agencies that must be displayed in the app
+- the colors to use for the logo and app icons
+- the text to use in the logo and app icons
+
+While this step is completed, you may begin creating content.
+
+#Content Creation 
+Please review the [Content Creation guidelines](https://github.com/CPHDH/Curatescape/wiki#content-creation) for specific details about content creation. In order for your app to be created, tested, and submitted to the app stores, we ask licensees to meet the following minimum content requirements in addition to all the steps completed above:
+- at least 5 public items, each containing at least one image
+- at least 1 public tour, each containing at least one public item

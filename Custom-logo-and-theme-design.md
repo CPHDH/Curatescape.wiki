@@ -1,6 +1,6 @@
 [&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/) 
 
-_**NOTICE**: The following information is for organizations and individuals considering custom design. For licensees using the branding and design services included in their contract, please see the [[Basic information checklist]] and/or contact your project manager._
+_**NOTICE**: The following information is for organizations and individuals considering custom design. For licensees using the branding and design services included in their contract, please review the identity, branding, and design sections of the [[Basic information checklist]] and/or contact your project manager._
 
 Paid Curatescape projects include customized logo and site design based on the current Curatescape branding. Compare, for example, [Cleveland Historical](http://clevelandhistorical.org) and [Spokane Historical](http://spokanehistorical.org). Each uses a variation on the "speech bubble" logo and the Curatescape theme with some basic custom configurations (e.g. link colors, etc.). [Connecticut Communities](http://connecticutcommunities.org/) on the other hand, designed their own logo, and customized the Curatescape theme using advanced techniques (uploading a separate stylesheet to override and change certain elements of the default design, for example the header and footer areas). Finally, the Smithsonian's [Community of Gardens](http://www.communityofgardens.org/) project designed their own logo from scratch and used the Curatescape framework to create a completely original website design. 
 

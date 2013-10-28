@@ -17,4 +17,4 @@ Please create a Github account and use the Issues tracker at [github.com/CPHDH/C
 
 
 ### Can I create a Curatescape project with my own design and/or branding?
-Yes. While paid Curatescape projects include some customizable elements, licensing organizations and individuals may wish to create their own look from scratch. Please review [[Custom logo and theme design]] for details compatibility requirements and other considerations.
+Yes. While paid Curatescape projects include some customizable elements, licensing organizations and individuals may wish to create their own look from scratch. Please review [[Custom logo and theme design]] for details on compatibility requirements and other considerations.

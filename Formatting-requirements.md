@@ -33,7 +33,7 @@ _As of MobileHistorical v. 1.0, media file citations are embedded within media c
 
 - Paint (Windows, pre-installed)<nowiki>*</nowiki>
 - Preview (Mac, pre-installed)
-- [The GIMP](http://www.gimp.org ) (open source; Windows, Linux, Mac)
+- [GIMP](http://www.gimp.org ) (open source; Windows, Linux, Mac)
 - [Seashore](http://seashore.sourceforge.net/The_Seashore_Project/About.html ) (open source; Mac)
 - Adobe Photoshop or other premium/professional-grade image editing tools
 
@@ -41,11 +41,11 @@ _<nowiki>*</nowiki>Paint does not have an option for downsampling images but is 
 
 ####Suggested File Format####
 
-- JPG
+- JPG or PNG
 
 ####Suggested Settings for Mobile Viewing####
 
-- Filesize: 40Kb to 200Kb
+- Filesize: less than 200Kb
 - Dimensions: 1,000px on longest side
 - Resolution: will vary between images (see [[Image Downsampling]])
 

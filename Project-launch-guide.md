@@ -1,3 +1,5 @@
+[&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/)
+
 Each licensee should use the following roadmap to get from project initiation to project launch.
 
 ##Initiation

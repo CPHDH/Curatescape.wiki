@@ -21,9 +21,10 @@ While this step is completed, you may begin creating content.
 
 ##Content Creation phase
 Please review the [Content Creation guidelines](https://github.com/CPHDH/Curatescape/wiki#content-creation) for specific details about content creation. In order for your app to be created, tested, and submitted to the app stores, we ask licensees to meet the following minimum content requirements in addition to all the steps completed above:
-- at least 5 public items, each containing at least one image
+- at least 10 public items, each containing at least one image
 - at least 1 public tour, each containing at least one public item
-You can continue to create content after this point at your leisure. All public content created in Omeka will be added to your apps in real time.
+
+_You can continue to create content after this point at your leisure. All public content created in Omeka will be added to your apps in real time._
 
 ##Deployment
 Once the above steps are completed and you give the go-ahead, your apps will be created, tested, and submitted to the app stores. When the apps are available for download (typically withing a couple weeks of submission), you will be provided with links and other information that you can use to promote the app on your Omeka website (by entering the information in your "theme settings" area).

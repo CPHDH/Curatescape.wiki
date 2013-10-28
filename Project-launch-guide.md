@@ -11,6 +11,7 @@ Each licensee should use the following roadmap to get from project initiation to
 - submit completed [[Basic information checklist]]
 
 \* _Your service agreement may include hosting. If not, we recommend [Webfaction](http://www.webfaction.com/?affiliate=mhistadmin "Webfaction (affiliate link)")._
+
 \** _If your service agreement includes hosting, we will install/configure Omeka and Curatescape tools._
 
 ##Design phase

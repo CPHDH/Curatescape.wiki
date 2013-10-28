@@ -1,7 +1,4 @@
-The wiki is for technical documentation, issue tracking, and user guides that may be of use to existing developers, designers and participants within the Mobile Historical project. For more information about Curatescape and the Mobile Historical initiative, please visit [curatescape.org](http://Curatescape.org/).
-
-## Planning ##
-- [[Basic information checklist]]
+The wiki is for technical documentation, issue tracking, and user guides that may be of use to existing developers, designers and Curatescape licensees. For more information about Curatescape and the Mobile Historical initiative, please visit [curatescape.org](http://Curatescape.org/).
 
 ## Server setup ##
 - [[Server requirements]]
@@ -11,6 +8,10 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 ## Client applications setup ##
 
 As of Curatescape Version 1.0, client application source code is not publicly available. To learn more about licensing options, visit [curatescape.org](http://Curatescape.org/)  
+
+## For Licensees ##
+- [[Basic information checklist]]
+- [[Project Launch Guide]]
 
 
 ## Content Creation ##

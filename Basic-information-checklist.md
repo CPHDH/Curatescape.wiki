@@ -1,12 +1,13 @@
 [&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/)
 
-The following information must be submitted at initiation of project. [Download as text file (.rtf)](http://cl.ly/180q25140i21)
+The following information must be submitted at initiation of project. [Download as PDF Form](http://cl.ly/2X2C2p0I3Q1M)
 
 
-##General##
-
+##General Project Information##
 - Project Name
-- Website URL
+- Project URL
+
+##Billing Information##
 - Key Billing/Signing Authority Address
 - Project Manager Address
 - Project Manager Email
@@ -14,12 +15,13 @@ The following information must be submitted at initiation of project. [Download 
 
 ##Social Media##
 - Twitter #hashtag
+- Twitter user name
+- Facebook URL
 
-##Public Contact info##
+##Primary Contact Information##
 - Name
 - Phone
 - Email
-- Mailing Address
 
 ##Location##
 _Visit [www.latlong.net](http://www.latlong.net/) to get the following information using Google Maps_

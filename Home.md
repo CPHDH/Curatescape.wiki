@@ -11,6 +11,7 @@ As of Curatescape Version 1.0, client application source code is not publicly av
 
 ## For Licensees ##
 - [[Basic information checklist]]
+- [[Sample Legal Documents]]
 - [[Custom logo and theme design]]
 - [[Project Launch Guide]]
 

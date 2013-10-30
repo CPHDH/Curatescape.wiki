@@ -4,7 +4,6 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 - [[Server requirements]]
 - [Preparing to Install (omeka.org)](http://omeka.org/codex/Preparing_to_Install)
 - [[Configuring Omeka for Curatescape]] 
-- [[Custom logo and theme design]]
 
 ## Client applications setup ##
 

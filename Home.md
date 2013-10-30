@@ -4,24 +4,17 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 - [[Server requirements]]
 - [Preparing to Install (omeka.org)](http://omeka.org/codex/Preparing_to_Install)
 - [[Configuring Omeka for Curatescape]] 
+- [[Custom logo and theme design]]
 
 ## Client applications setup ##
 
 As of Curatescape Version 1.0, client application source code is not publicly available. To learn more about licensing options, visit [curatescape.org](http://Curatescape.org/)  
-
-## For Licensees ##
-- [[Basic information checklist]]
-- [[Sample Legal Documents]]
-- [[Custom logo and theme design]]
-- [[Project Launch Guide]]
-
 
 ## Content Creation ##
 - [[Conceptual and organizational framework]]
 - [[Formatting requirements]]
 - [[Creating a story]]
 - [[Creating a tour]]
-
 
 ##Bug Reporting and Feature Requests##
 - [GitHub issue tracking](https://github.com/CPHDH/Curatescape/issues) (GitHub account required)

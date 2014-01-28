@@ -84,6 +84,5 @@ _It is recommended to name files prior to upload according to the example: siten
 
 - Target size: 5Mb maximum
 - Target bitrate: 500Kbps maximum
-- Dimensions: 480px wide (height will depend on original aspect ratio)
 
 See also: [[creating Handbrake presets]]

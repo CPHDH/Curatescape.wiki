@@ -9,7 +9,7 @@ You may choose to skip the manual process below and instead download and import 
 - The new preset will be called '(import)Curatescape'.
 - If you are using Handbrake version 0.9.6 for Mac, you may need to do the following additional steps to set the correct dimensions: 
  - Open a video file and apply the '(import)Curatescape' preset by clicking on it in the preset sidebar.
- - Click the 'New Preset' button to create a new preset based on the current settings (the preset you just imported). Call this one 'Curatescape' and set the custom picture settings to 480 wide, leaving the height blank. (See [example screenshot](http://f.cl.ly/items/402K2I383T0k3y0C221z/Screen%20Shot%202014-01-29%20at%2012.44.55%20PM.png) above)
+ - Click the 'New Preset' button to create a new preset based on the current settings (the preset you just imported). Call this one 'Curatescape' and set the custom picture settings to (at least) 480 wide, leaving the height blank. 
  - Save the new 'Curatescape' preset
  - Delete the old '(import)Curatescape' preset.
 

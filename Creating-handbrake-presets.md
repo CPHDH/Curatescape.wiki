@@ -22,12 +22,13 @@ These are the current recommended settings:
 - File Extension: M4V
 - Codec (video): H.264 (x264)
 - Target Bitrate (Mb): 500
-- Bitrate (audio, all tracks): 80 kbps
+- Check the box to "Use x264 Advanced Options Panel"
+- Bitrate (audio, all tracks): 80 kbps or higher
 - Codec (audio, first track): AC3 (ffmpeg), mono
 - Codec (audio, second track): AAC (faac), mono
 - Set all Advanced options to 'Default' except for "Reference Frames," which can be set to 4. (In order to edit the Advanced settings, you will need to check the "Use x264 Advanced Options Panel" checkbox in the main Video tab)
-- Click on “picture settings” and change the width to 480, preserving the aspect ratio and setting “anamorphic” to “none”
-- Save these settings as a new preset, e.g. “Curatescape,” by clicking the + button and choosing the custom size setting before pressing OK (set the width to 480 and leave the height blank)
+- Click on “picture settings” and change the width to 480 or higher, preserving the aspect ratio and setting “anamorphic” to “none”
+- Save these settings as a new preset, e.g. “Curatescape,” by clicking the + button and choosing the custom size setting before pressing OK (again set your desired width and leave the height blank)
 
 _Note that in some cases (such as with legacy videos created with a non-widescreen aspect ratio), the picture settings will need to be manually tweaked. Always play the video to test before posting._
 

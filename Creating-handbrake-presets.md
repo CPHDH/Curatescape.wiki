@@ -3,7 +3,7 @@
 If you use Handbrake to re-encode your source video for web streaming, you may find it useful to create a project-specific preset. 
 
 ####Import presets####
-You may choose to skip the manual process below and instead download and import the 'Curatescape' preset file: [HB_Export_Curatescape.plist](http://cl.ly/2J390c1f0o1h). 
+You may choose to skip the manual process below and instead download and import the 'Curatescape' preset file: [HB_Export_Curatescape.plist](http://cl.ly/2Y3c2F1H3Y2K). 
 ![example screenshot](http://curatescape.org/assets/HB_add-preset.png)
 - Use the preset import feature in Handbrake to import the file: [HB_Export_Curatescape.plist](http://cl.ly/2J390c1f0o1h)
 - The new preset will be called '(import)Curatescape'.

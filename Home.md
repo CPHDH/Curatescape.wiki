@@ -19,5 +19,11 @@ As of Curatescape Version 1.0, client application source code is not publicly av
 ### How do I request a feature or submit a bug report?
 Please create a Github account and use the Issues tracker at [github.com/CPHDH/Curatescape/issues](https://github.com/CPHDH/Curatescape/issues). 
 
-### Can I create a Curatescape project with my own design and/or branding?
+###Can I create a Curatescape project with my own design and/or branding?
 Yes. While paid Curatescape projects include some customizable elements, licensing organizations and individuals may wish to create their own look from scratch. Please review [[Custom logo and theme design]] for details on compatibility requirements and other considerations.
+
+###Video is not working on my site! How do I fix it?
+First, make sure that you have reviewed the video formatting requirements. Video should play fine on _all major browsers/devices_ if your file is formatted according to the [Curatescape video recommendations](https://github.com/CPHDH/Curatescape/wiki/Formatting-requirements#wiki-video). Assuming your video is properly encoded, you may need to add the following to your .htaccess file:
+`
+AddType video/mp4 mp4 m4v
+`

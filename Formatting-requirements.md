@@ -87,4 +87,5 @@ _It is recommended to name files prior to upload according to the example: siten
 
 See also: [creating Handbrake presets (includes detailed encoding information)](https://github.com/CPHDH/Curatescape/wiki/Creating-handbrake-presets)
 
-Note for self-hosted sites only: Add the following to the .htaccess file in the root of your installation: `AddType video/mp4 mp4 m4v`
+_**Note for self-hosted sites only: Add the following to the .htaccess file in the root of your installation:**_
+`AddType video/mp4 mp4 m4v`

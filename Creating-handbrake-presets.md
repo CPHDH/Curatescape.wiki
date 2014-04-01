@@ -19,7 +19,7 @@ These are the current recommended settings:
 - File Format: MP4
 - File Extension: M4V
 - Codec (video): H.264 (x264)
-- Target Bitrate (Mb): 500
+- Target Bitrate (Mb): 500 or higher as needed
 - Check the box to "Use x264 Advanced Options Panel"
 - Bitrate (audio, all tracks): 80 kbps or higher
 - Codec (audio, first track): AC3 (ffmpeg), mono

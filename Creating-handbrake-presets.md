@@ -21,7 +21,7 @@ These are the current recommended settings:
 - Codec (video): H.264 (x264)
 - Target Bitrate (Mb): 500 or higher as needed
 - Check the box to "Use x264 Advanced Options Panel"
-- Bitrate (audio, all tracks): 80 kbps or higher
+- Bitrate (audio, all tracks): 80 kbps or higher as needed
 - Codec (audio, first track): AC3 (ffmpeg), mono
 - Codec (audio, second track): AAC (faac), mono
 - Set all Advanced options to 'Default' except for "Reference Frames," which can be set to 4. (In order to edit the Advanced settings, you will need to check the "Use x264 Advanced Options Panel" checkbox in the main Video tab)

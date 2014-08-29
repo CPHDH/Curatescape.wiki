@@ -3,8 +3,8 @@
 If you use Handbrake to re-encode your source video for web streaming, you may find it useful to create a project-specific preset. 
 
 ####Import presets####
-You may choose to skip the manual process below and instead download and import the 'Curatescape' preset file: [HB_Export_Curatescape.plist](http://cl.ly/2Y3c2F1H3Y2K). 
-- Use the preset import feature in Handbrake to import the file: [HB_Export_Curatescape.plist](http://cl.ly/2Y3c2F1H3Y2K)
+You may choose to skip the manual process below and instead download and import the 'Curatescape' preset file: [HB_Export_Curatescape.plist](http://cl.ly/370O360e1M1L). 
+- Use the preset import feature in Handbrake to import the file: [HB_Export_Curatescape.plist](http://cl.ly/370O360e1M1L)
 - The new preset will be called 'Curatescape, v. 2.5'.
 
 #####Importing Preset with Handbrake 0.9.9 on Mac OSX#####
@@ -25,7 +25,7 @@ These are the current recommended settings:
 - Codec (audio, first track): AC3 (ffmpeg), mono
 - Codec (audio, second track): AAC (faac), mono
 - Set all Advanced options to 'Default' except for "Reference Frames," which can be set to 4. (In order to edit the Advanced settings, you will need to check the "Use x264 Advanced Options Panel" checkbox in the main Video tab)
-- Click on “picture settings” and change the width to 480 or higher, preserving the aspect ratio and setting “anamorphic” to “none”
+- Click on “picture settings” and change the width to 640 or higher, preserving the aspect ratio and setting “anamorphic” to “none”
 - Save these settings as a new preset, e.g. “Curatescape,” by clicking the + button and choosing the custom size setting before pressing OK (again set your desired width and leave the height blank)
 
 _Note that in some cases (such as with legacy videos created with a non-widescreen aspect ratio), the picture settings will need to be manually tweaked. Always play the video to test before posting._

@@ -32,17 +32,16 @@ First, make sure that you have reviewed the video formatting requirements. Video
 ###How can I speed up my site?
 Make sure you have enabled caching in your .htaccess file by uncommenting the following lines...
 
-`
+
     <IfModule mod_expires.c>
-    <FilesMatch "\.(js|ico|gif|jpg|png|css)$">
-        ExpiresActive on
-        ExpiresDefault "access plus 10 day"
-    </FilesMatch>
-    </IfModule>`
+        <FilesMatch "\.(js|ico|gif|jpg|png|css)$">
+            ExpiresActive on
+            ExpiresDefault "access plus 10 day"
+        </FilesMatch>
+    </IfModule>
 
 Next, enable GZIP by adding the following.
-`
+
     <IfModule mod_deflate.c>
-    AddOutputFilterByType DEFLATE text/html text/css text/javascript
+        AddOutputFilterByType DEFLATE text/html text/css text/javascript
     </IfModule>
-`

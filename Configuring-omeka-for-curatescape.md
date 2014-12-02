@@ -21,6 +21,6 @@ Activate the theme in <code>/admin/themes/</code> and press the 'Configure' butt
 Install and activate the required 'Curatescape' plugins. See: [Getting Started with Plugins (Omeka.org)] (http://omeka.org/codex/Getting_Started_with_Plugins ). 
 
 ##Server Optimizations##
-Enable Caching and GZIP in your .htaccess file. See: (FAQ: How can I speed up my site?)[https://github.com/CPHDH/Curatescape/wiki#how-can-i-speed-up-my-site]
+Enable Caching and GZIP in your .htaccess file. See: [FAQ: How can I speed up my site?](https://github.com/CPHDH/Curatescape/wiki#how-can-i-speed-up-my-site)
 
-If compatible video files are not playing, try adding the mp4/m4v file type to your .htaccess file. See: (FAQ: Video is not working on my site! How do I fix it?)[https://github.com/CPHDH/Curatescape/wiki#video-is-not-working-on-my-site-how-do-i-fix-it]
+If compatible video files are not playing, try adding the mp4/m4v file type to your .htaccess file. See: [FAQ: Video is not working on my site! How do I fix it?](https://github.com/CPHDH/Curatescape/wiki#video-is-not-working-on-my-site-how-do-i-fix-it)

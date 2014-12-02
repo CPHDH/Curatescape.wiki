@@ -15,7 +15,7 @@ For compatibility with the licensed native apps, every Curatescape site must inc
 
 ### JSON Output
 For full compatibility, the custom MobileJSON output for each section of the site must be accessible by the client applications.
-- Item (browse): [example](http://clevelandhistorical.org/items/browse?output=mobile-json) 
+- Items (browse): [example](http://clevelandhistorical.org/items/browse?output=mobile-json) 
 - Item (show): [example](http://clevelandhistorical.org/items/show/88?output=mobile-json)
 - Tours (browse): [example](http://clevelandhistorical.org/tour-builder/tours/browse?output=mobile-json)
 - Tour (show): [example](http://clevelandhistorical.org/tour-builder/tours/show/id/7?output=mobile-json)

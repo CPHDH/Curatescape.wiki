@@ -24,6 +24,33 @@ Yes. While paid Curatescape projects include some customizable elements, licensi
 
 ###Video is not working on my site! How do I fix it?
 First, make sure that you have reviewed the video formatting requirements. Video should play fine on _all major browsers/devices_ if your file is formatted according to the [Curatescape video recommendations](https://github.com/CPHDH/Curatescape/wiki/Formatting-requirements#wiki-video). Assuming your video is properly encoded, you may need to add the following to your .htaccess file:
+
 `
 AddType video/mp4 mp4 m4v
+`
+
+###How can I speed up my site?
+Make sure you have enabled caching in your .htaccess file by uncommenting the following lines...
+
+`
+# --------#
+# Caching #
+# --------#
+
+<IfModule mod_expires.c>
+    <FilesMatch "\.(js|ico|gif|jpg|png|css)$">
+        ExpiresActive on
+        ExpiresDefault "access plus 10 day"
+    </FilesMatch>
+</IfModule>`
+
+Next, enable GZIP by adding the following.
+`
+# --------#
+# GZIP #
+# --------#
+
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css text/javascript
+</IfModule>
 `

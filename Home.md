@@ -33,10 +33,6 @@ AddType video/mp4 mp4 m4v
 Make sure you have enabled caching in your .htaccess file by uncommenting the following lines...
 
 `
-# --------#
-# Caching #
-# --------#
-
 <IfModule mod_expires.c>
     <FilesMatch "\.(js|ico|gif|jpg|png|css)$">
         ExpiresActive on
@@ -46,10 +42,6 @@ Make sure you have enabled caching in your .htaccess file by uncommenting the fo
 
 Next, enable GZIP by adding the following.
 `
-# --------#
-# GZIP #
-# --------#
-
 <IfModule mod_deflate.c>
     AddOutputFilterByType DEFLATE text/html text/css text/javascript
 </IfModule>

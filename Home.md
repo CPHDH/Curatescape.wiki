@@ -45,3 +45,8 @@ These two changes should make a considerable difference in page load times.
 
 ###Can I migrate or batch ingest content into Curatescape?
 There are many ways to migrate or ingest content into Omeka. However, in most cases, it is not recommended. Curatescape projects use Omeka in unique manner. Read more about Curatescape's [[conceptual and organizational framework]]. If you still wish to migrate or ingest data in bulk, please contact your project manager or visit [omeka.org](http://omeka.org) for more information.
+
+###My Curatescape site doesn't have a "Curatescape Story" item type!
+Simply install the [CuratescapeAdminHelper](https://github.com/CPHDH/CuratescapeAdminHelper) plugin. Activating the plugin will automatically create the "Curatescape Story" item type and a bunch of handy custom fields. It will also add some helpful options to the admin user interface. 
+
+For Curatescape sites with large amounts of legacy content (that is, content created specifically for an older version of Curatescape), enable the "Migration Helper" configuration. This will allow you to batch convert legacy items to the new format. _NOTE: This option is *emphatically* not for newer projects and should only be used once per item if at all. Failure to use this option properly can result in a lot of duplicate content. Seriously, don't use it unless someone tells you to!_

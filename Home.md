@@ -23,10 +23,7 @@ Please create a Github account and use the Issues tracker at [github.com/CPHDH/C
 Yes. While paid Curatescape projects include some customizable elements, licensing organizations and individuals may wish to create their own look from scratch. Please review [[Custom logo and theme design]] for details on compatibility requirements and other considerations.
 
 ###Video is not working on my site! How do I fix it?
-First, make sure that you have reviewed the video formatting requirements. Video should play fine on _all major browsers/devices_ if your file is formatted according to the [Curatescape video recommendations](https://github.com/CPHDH/Curatescape/wiki/Formatting-requirements#wiki-video). Assuming your video is properly encoded, you may need to add the following to your .htaccess file:
-
-    AddType video/mp4 mp4 m4v
-
+First, make sure that you have reviewed the video formatting requirements. Video should play fine on _all major browsers/devices_ if your file is formatted according to the [Curatescape video recommendations](https://github.com/CPHDH/Curatescape/wiki/Formatting-requirements#wiki-video). Assuming your video is properly encoded, you may need to add the following to your .htaccess file: `AddType video/mp4 mp4 m4v`
 
 ###How can I speed up my site?
 Make sure you have enabled caching in your .htaccess file by uncommenting the following lines...
@@ -45,3 +42,6 @@ Next, enable GZIP by adding the following...
     </IfModule>
 
 These two changes should make a considerable difference in page load times.  
+
+###Can I migrate or batch ingest content into Curatescape?
+There are many ways to migrate or ingest content into Omeka. However, in most cases, it is not recommended. Curatescape projects use Omeka in unique manner. Read more about Curatescape's [[conceptual and organizational framework]]. If you still wish to migrate or ingest data in bulk, please contact your project manager or visit [omeka.org](http://omeka.org) for more information.

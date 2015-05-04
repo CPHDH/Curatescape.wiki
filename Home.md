@@ -10,7 +10,7 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 As of Curatescape Version 1.0, client application source code is not publicly available. To learn more about licensing options, visit [curatescape.org](http://Curatescape.org/)  
 
 ## Content Creation ##
-- [[Conceptual and organizational framework]]
+- [[Content Layout Guide]]
 - [[Formatting requirements]]
 - [[Creating a story]]
 - [[Creating a tour]]
@@ -44,7 +44,7 @@ Next, enable GZIP by adding the following...
 These two changes should make a considerable difference in page load times.  
 
 ###Can I migrate or batch ingest content into Curatescape?
-There are many ways to migrate or ingest content into Omeka. However, in most cases, it is not recommended. Curatescape projects use Omeka in unique manner. Read more about Curatescape's [[conceptual and organizational framework]]. If you still wish to migrate or ingest data in bulk, please contact your project manager or visit [omeka.org](http://omeka.org) for more information.
+There are many ways to migrate or ingest content into Omeka. However, in most cases, it is not recommended. Curatescape projects use Omeka in unique manner. Read more about Curatescape's conceptual and organizational framework in the [[Content Layout Guide]]. If you still wish to migrate or ingest data in bulk, please contact your project manager or visit [omeka.org](http://omeka.org) for more information.
 
 ###My Curatescape site doesn't have a "Curatescape Story" item type!
 Simply install the [CuratescapeAdminHelper](https://github.com/CPHDH/CuratescapeAdminHelper) plugin. Activating the plugin will automatically create the "Curatescape Story" item type and a bunch of handy custom fields. It will also add some helpful options to the admin user interface. 

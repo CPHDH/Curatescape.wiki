@@ -3,7 +3,7 @@
     * [Preparing to Install (omeka.org)](http://omeka.org/codex/Preparing_to_Install)
     * [[Configuring Omeka for Curatescape]] 
 * [Content Creation](https://github.com/CPHDH/Curatescape/wiki#content-creation)
-    * [[Conceptual and organizational framework]]
+    * [[Content Layout Guide]]
     * [[Formatting requirements]]
     * [[Creating a story]]
     * [[Creating a tour]]

@@ -11,6 +11,6 @@ To sum it up, what you need is known as a LAMP server (basically, any server wit
 ###Choosing a host###
 Some hosting companies are definitely better than others when it comes to running Omeka. You can find a list of recommended hosts at [omeka.org/codex/Hosting_Suggestions](http://omeka.org/codex/Hosting_Suggestions)
 
-While Curatescape does not endorse one company over another, we can tell you that we use Webfaction for many of our projects and have had a good experience. Here is an affiliate link if you would like to sign up with them: [Webfaction affiliate link](http://www.webfaction.com?affiliate=mhistadmin).
+While Curatescape does not endorse one company over another, we can tell you that we use Webfaction for many of our projects and have had a good experience. Sign up here: [Webfaction (affiliate link)](http://www.webfaction.com?affiliate=mhistadmin).
 
 _Some users have reported that Network Solutions requires a comparatively more expensive VPS service in order to properly run Omeka. Thus, we do not recommend using Network Solutions for most use cases._

@@ -1,3 +1,4 @@
+* [Home](/)
 * [Server Setup](https://github.com/CPHDH/Curatescape/wiki#server-setup)
     * [[Server requirements]]
     * [[Obtaining and Configuring a Domain Name]]

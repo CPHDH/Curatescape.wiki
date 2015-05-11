@@ -2,6 +2,7 @@ The wiki is for technical documentation, issue tracking, and user guides that ma
 
 ## Server setup ##
 - [[Server requirements]]
+- [[Obtaining and Configuring a Domain Name]]
 - [Preparing to Install (omeka.org)](http://omeka.org/codex/Preparing_to_Install)
 - [[Configuring Omeka for Curatescape]] 
 

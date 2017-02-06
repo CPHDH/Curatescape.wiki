@@ -4,17 +4,17 @@ _**NOTICE**: The following information is for organizations and individuals cons
 
 ***
 
-Paid Curatescape projects include customized logo and site design based on the current Curatescape branding. Compare, for example, [Cleveland Historical](http://clevelandhistorical.org) and [Spokane Historical](http://spokanehistorical.org). Each uses a variation on the "speech bubble" logo and the Curatescape theme with some basic custom configurations (e.g. link colors, etc.). [Connecticut Communities](http://connecticutcommunities.org/) on the other hand, designed their own logo, and customized the Curatescape theme using advanced techniques (uploading a separate stylesheet to override and change certain elements of the default design, for example the header and footer areas). Finally, the Smithsonian's [Community of Gardens](http://www.communityofgardens.org/) project designed their own logo from scratch and used the Curatescape framework to create a more unique website design. 
+Paid Curatescape projects include customized logo and site design based on the current Curatescape branding. Compare, for example, [Cleveland Historical](http://clevelandhistorical.org) and [Spokane Historical](http://spokanehistorical.org). Each uses a variation on the "speech bubble" logo and the Curatescape theme with some basic custom configurations (e.g. link colors, etc.). [Adelaide City Explorer](http://adelaidecityexplorer.com.au/) on the other hand, designed their own logo, and customized the Curatescape theme using advanced techniques (uploading a separate stylesheet to override and change certain elements of the default design, for example the header and footer areas). Finally, the Smithsonian's [Community of Gardens](https://communityofgardens.si.edu/) project designed their own logo from scratch and used the Curatescape framework to create a more unique website design. 
 
 While the default "speech bubble" branding and default Curatescape theme are included within your license agreement, other customizations may require you to hire an outside developer or designer. In so doing, please keep in mind the following considerations:
 
 ##Compatibility
 
 ### Plugins
-For compatibility with the licensed native apps, every Curatescape site must include following plugins: MobileJSON, Image Tree, Geolocation and TourBuilder. As long as those plugins are activated and functional, designers/developers may alter Omeka's display or functionality however they like.
+For compatibility with the licensed native apps, every Curatescape site must include following plugins: CuratescapeJSON, Geolocation and TourBuilder. As long as those plugins are activated and functional, designers/developers may alter Omeka's display or functionality however they like.
 
 ### JSON Output
-For full compatibility, the custom MobileJSON output for each section of the site must be accessible by the client applications.
+For full compatibility, the custom CuratescapeJSON output for each section of the site must be accessible by the client applications.
 - Items (browse): [example](http://clevelandhistorical.org/items/browse?output=mobile-json) 
 - Item (show): [example](http://clevelandhistorical.org/items/show/88?output=mobile-json)
 - Tours (browse): [example](http://clevelandhistorical.org/tour-builder/tours/browse?output=mobile-json)

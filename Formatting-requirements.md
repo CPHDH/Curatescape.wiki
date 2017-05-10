@@ -55,6 +55,7 @@ _It is recommended to name files prior to upload according to the example: siten
 #### Suggested Audio Editing Tools ####
 
 - [Audacity](http://audacity.sourceforge.net/ ), including the [LAME MP3 Encoder](http://lame.sourceforge.net/ )
+- Adobe Audition, Logic Pro, or other premium/professional-grade audio editing tools
 
 #### Required File Format ####
 
@@ -69,6 +70,7 @@ _It is recommended to name files prior to upload according to the example: siten
 #### Suggested Video Encoding Tools ####
 
 - [Handbrake](http://handbrake.fr/ )
+- Adobe Media Encoder or other premium/professional-grade video encoding tools
 
 #### Required File Format ####
 

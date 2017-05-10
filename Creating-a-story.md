@@ -12,7 +12,7 @@ Press the "Add Item" button at the bottom of the entry form to save the item. Th
 
 After saving, return to the item record and click the edit links for each uploaded file. Follow the instructions to add file-level metadata. This metadata is used to create the captions and list views for each file.
 
-##Important Notes
+## Important Notes
 
 - The first image in your file list will be used as the representative thumbnail for the entry. This image will be used in various places on the site and in the app, so choosing a good first image is recommended.
 - Be sure to review the [[Formatting requirements]] to reduce errors and ensure maximum compatibility.

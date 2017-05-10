@@ -2,32 +2,32 @@
 
 Due to the cross-platform nature of Curatescape, the content must be carefully composed to work properly in each context (multiple desktop and mobile browsers, different iOS and Android hardware and software versions, large variations in available bandwidth, etc). Please carefully review the Technical Requirements page to make sure your content meets basic compatibility standards. 
 
-##Text##
+## Text ##
 
-####Text Formatting####
+#### Text Formatting ####
 
 - Plain Text (as opposed to HTML) is required.
 
 __Warning:__ Copy-pasting text from rich text editors or word processors like Microsoft Office or OpenOffice/LibreOffice _will_ cause problems, not just with Omeka, but with most web-based content management systems. Word processors were designed and evolved over time to meet print publishing needs, but include hidden code that is generally not compatible with web standards.
 
-####Suggested Style Guidelines####
+#### Suggested Style Guidelines ####
 
 - Double space between paragraphs
 - Do not indent paragraphs (or enforce an alternate policy across all content)
 
-####Suggested Text Length####
+#### Suggested Text Length ####
 
 - Main text: approximately 500 words
 - Media captions (images, audio, video): approximately 100 words, followed by uniform citation)
 
-####Suggested Text Editing tools####
+#### Suggested Text Editing tools ####
 For the time being, it is recommended that users compose content directly into the Omeka interface or use a plain text/code editor to write offline drafts. Here are some good options.
 - [TextWrangler](http://www.barebones.com/products/textwrangler/ ) for Mac
 - [NotePad++](http://notepad-plus-plus.org/ ) for Windows/Linux. 
 
-##Images##
+## Images ##
 
-####Suggested Image Editing Tools####
+#### Suggested Image Editing Tools ####
 
 - Paint (Windows, pre-installed)<nowiki>*</nowiki>
 - Preview (Mac, pre-installed)
@@ -37,11 +37,11 @@ For the time being, it is recommended that users compose content directly into t
 
 _<nowiki>*</nowiki>Paint does not have an option for downsampling images but is fine for cropping, rotating, and resizing._
 
-####Suggested File Format####
+#### Suggested File Format ####
 
 - JPG or PNG
 
-####Suggested Settings for Mobile Viewing####
+#### Suggested Settings for Mobile Viewing ####
 
 - Filesize: less than 200Kb
 - Dimensions: 1,000px on longest side
@@ -49,41 +49,38 @@ _<nowiki>*</nowiki>Paint does not have an option for downsampling images but is 
 
 _It is recommended to name files prior to upload according to the example: sitename-source-imagetitle.jpg_
 
-##Audio##
+## Audio ##
 
-####Suggested Audio Editing Tools####
+#### Suggested Audio Editing Tools ####
 
 - [Audacity](http://audacity.sourceforge.net/ ), including the [LAME MP3 Encoder](http://lame.sourceforge.net/ )
 
-####Required File Format####
+#### Required File Format ####
 
 - MP3
 
-####Suggested Settings for Mobile Streaming####
+#### Suggested Settings for Mobile Streaming ####
 
 - Filesize: 1-2Mb maximum (see [[Adjusting Filesize in Audacity]])
 
-##Video##
+## Video ##
 
-####Suggested Video Encoding Tools####
+#### Suggested Video Encoding Tools ####
 
-- [Handbrake](http://handbrake.fr/ ) ([[creating Handbrake presets]])
+- [Handbrake](http://handbrake.fr/ )
 
-####Required File Format####
+#### Required File Format ####
 
 - H.264 video encoding
 - Dual track audio encoding:
  - AAC (Core Audio)
  - AC3 (ffmpeg)
 - MP4 file format
-- M4V file extension
 
-####Suggested Settings for Mobile Streaming####
+#### Suggested Settings for Mobile Streaming ####
 
-- Target size: 5Mb maximum
-- Target bitrate: 500Kbps or higher as needed
-
-See also: [creating Handbrake presets (includes detailed encoding information)](https://github.com/CPHDH/Curatescape/wiki/Creating-handbrake-presets)
+- Target size: 20Mb maximum
+- Target bitrate: 1mbps or higher as needed
 
 _**Note for self-hosted sites only:**_ 
 Add the following to the .htaccess file in the root of your installation:

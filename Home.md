@@ -16,7 +16,7 @@ As of Curatescape Version 1.0, client application source code is not publicly av
 - [[Creating a story]]
 - [[Creating a tour]]
 
-## Frequently Asked Questions##
+## Frequently Asked Questions ##
 ### How do I request a feature or submit a bug report?
 Please create a Github account and use the Issues tracker at [github.com/CPHDH/Curatescape/issues](https://github.com/CPHDH/Curatescape/issues). 
 

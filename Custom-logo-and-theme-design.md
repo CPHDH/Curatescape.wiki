@@ -8,7 +8,7 @@ Paid Curatescape projects include customized logo and site design based on the c
 
 While the default "speech bubble" branding and default Curatescape theme are included within your license agreement, other customizations may require you to hire an outside developer or designer. In so doing, please keep in mind the following considerations:
 
-##Compatibility
+## Compatibility
 
 ### Plugins
 For compatibility with the licensed native apps, every Curatescape site must include following plugins: CuratescapeJSON, Geolocation and TourBuilder. As long as those plugins are activated and functional, designers/developers may alter Omeka's display or functionality however they like.

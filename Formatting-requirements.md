@@ -22,8 +22,9 @@ __Warning:__ Copy-pasting text from rich text editors or word processors like Mi
 
 #### Suggested Text Editing tools ####
 For the time being, it is recommended that users compose content directly into the Omeka interface or use a plain text/code editor to write offline drafts. Here are some good options.
+- [Atom](https://atom.io/) for Mac, Windows, and Linux
 - [TextWrangler](http://www.barebones.com/products/textwrangler/ ) for Mac
-- [NotePad++](http://notepad-plus-plus.org/ ) for Windows/Linux. 
+- [NotePad++](http://notepad-plus-plus.org/ ) for Windows and Linux. 
 
 ## Images ##
 
@@ -31,8 +32,8 @@ For the time being, it is recommended that users compose content directly into t
 
 - Paint (Windows, pre-installed)<nowiki>*</nowiki>
 - Preview (Mac, pre-installed)
-- [GIMP](http://www.gimp.org ) (open source; Windows, Linux, Mac)
-- [Seashore](http://seashore.sourceforge.net/The_Seashore_Project/About.html ) (open source; Mac)
+- [GIMP](http://www.gimp.org ) (Windows, Linux, Mac)
+- [ImageOptim](https://imageoptim.com) for downsampling large images (Mac)
 - Adobe Photoshop or other premium/professional-grade image editing tools
 
 _<nowiki>*</nowiki>Paint does not have an option for downsampling images but is fine for cropping, rotating, and resizing._

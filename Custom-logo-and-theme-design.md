@@ -1,6 +1,6 @@
 [&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/) 
 
-_**NOTICE**: The following information is for organizations and individuals considering custom design. For licensees using the branding and design services included in their contract, please review the identity, branding, and design sections of the [Basic information checklist](http://curatescape.org/wp-content/uploads/2016/07/Basic_Info_Checklist.docx) and/or contact your project manager._
+_**NOTICE**: The following information is for organizations and individuals considering custom design. For licensees using the branding and design services included in their contract, please review the identity, branding, and design sections of the [Basic information checklist](https://curatescape.org/docs/project-launch-guide/) and/or contact your project manager._
 
 ***
 

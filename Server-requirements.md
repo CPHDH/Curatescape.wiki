@@ -13,6 +13,6 @@ The amount of storage needed depends on how big you imagine your project will be
 ### Choosing a host ###
 Some hosting companies are definitely better than others when it comes to running Omeka. You can find a list of recommended hosts at [omeka.org/codex/Hosting_Suggestions](http://omeka.org/codex/Hosting_Suggestions)
 
-While Curatescape does not endorse one company over another, we can tell you that we use Webfaction for many of our projects and have had a good experience. Sign up here: [Webfaction (affiliate link)](http://www.webfaction.com?affiliate=mhistadmin).
+While Curatescape does not endorse one company over another, we can tell you that we use Reclaim Hosting for many of our projects and have had a good experience. Sign up here: [Reclaim Hosting](https://portal.reclaimhosting.com/aff.php?aff=155).
 
 _Some users have reported that Network Solutions requires a comparatively more expensive VPS service in order to properly run Omeka. Thus, we do not recommend using Network Solutions for most use cases._

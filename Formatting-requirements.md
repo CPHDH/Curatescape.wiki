@@ -1,14 +1,14 @@
 [&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/)
 
-Due to the cross-platform nature of Curatescape, the content must be carefully composed to work properly in each context (multiple desktop and mobile browsers, different iOS and Android hardware and software versions, large variations in available bandwidth, etc). Please carefully review the Technical Requirements page to make sure your content meets basic compatibility standards. 
+Due to the cross-platform nature of Curatescape, the content must be carefully composed to work properly in each context (multiple desktop and mobile browsers, different iOS and Android hardware and software versions, large variations in available bandwidth, etc). Please review the Technical Requirements page to make sure your content meets basic compatibility standards. 
 
 ## Text ##
 
 #### Text Formatting ####
 
-- Plain Text (as opposed to HTML) is required.
+- Plain Text (as opposed to HTML) is recommended for most fields.
 
-__Warning:__ Copy-pasting text from rich text editors or word processors like Microsoft Office or OpenOffice/LibreOffice _will_ cause problems, not just with Omeka, but with most web-based content management systems. Word processors were designed and evolved over time to meet print publishing needs, but include hidden code that is generally not compatible with web standards.
+__Warning:__ Copy-pasting text from rich text editors or word processors like Microsoft Office or OpenOffice/LibreOffice _will_ cause problems, not just with Omeka, but with most web-based content management systems. Word processors were designed and evolved over time to meet print publishing needs, but often include hidden code that is generally not compatible with web standards.
 
 #### Suggested Style Guidelines ####
 
@@ -17,11 +17,11 @@ __Warning:__ Copy-pasting text from rich text editors or word processors like Mi
 
 #### Suggested Text Length ####
 
-- Main text: approximately 500 words
+- Main text: approximately 500-700 words
 - Media captions (images, audio, video): approximately 100 words, followed by uniform citation)
 
 #### Suggested Text Editing tools ####
-For the time being, it is recommended that users compose content directly into the Omeka interface or use a plain text/code editor to write offline drafts. Here are some good options.
+It is recommended that users compose content directly into the Omeka interface or use a plain text/code editor to write offline drafts. Here are some good free options.
 - [Atom](https://atom.io/) for Mac, Windows, and Linux
 - [TextWrangler](http://www.barebones.com/products/textwrangler/ ) for Mac
 - [NotePad++](http://notepad-plus-plus.org/ ) for Windows and Linux. 
@@ -45,7 +45,7 @@ _<nowiki>*</nowiki>Paint does not have an option for downsampling images but is 
 #### Suggested Settings for Mobile Viewing ####
 
 - Filesize: less than 200Kb
-- Dimensions: 1,000px on longest side
+- Dimensions: 1,080px on longest side (larger as needed; images of less than 800px are not recommended)
 - Resolution: will vary between images (see [[Image Downsampling]])
 
 _It is recommended to name files prior to upload according to the example: sitename-source-imagetitle.jpg_

@@ -5,7 +5,7 @@ Curatescape projects differ from typical Omeka projects in that the **Item** rec
 
 The screenshots below are using the _Curatescape Echo_ theme, but most of the same principles apply to the _Curatescape Classic_ theme.
 
-## Content Layout | Part 1
+## Content Layout | Parts 1-7
 1. **Subject**: This component is created using (in order of priority) the first _Dublin Core: Subject_ term or the first _Tag_. If no subject or tag is present, the item label will be used (e.g. Story). The text will link to the relevant list of items.
 2. **Title**: This component is created using the _Dublin Core: Title_. Avoid putting line breaks in the _Dublin Core: Title_ field.
 3. **Subtitle**: This component is created using the _Curatescape Story: Subtitle_ field. Avoid putting line breaks in the _Curatescape Story: Subtitle_ field.
@@ -16,12 +16,12 @@ The screenshots below are using the _Curatescape Echo_ theme, but most of the sa
 
 ![Content Layout 1](https://user-images.githubusercontent.com/441279/183951424-a59a000f-8f8a-401f-b5e0-ebebf502dc62.png)
 
-## Content Layout | Part 2
+## Content Layout | Part 8
 8. **File Metadata**: The caption for each file is created by editing the file after upload. The key metadata fields for the caption include _Dublin Core: Title_, _Dublin Core: Description_, _Dublin Core: Creator_, _Dublin Core: Source_, and _Dublin Core: Date_. If no text is present for the _Dublin Core: Title_ field, it will be displayed as "Untitled." If you wish to create a link for the _Dublin Core: Source_ field, you may use HTML. Bare/unlinked URLs are not recommended here or anywhere else. File captions are critical for conveying additional information about a file, and also for providing text-equivalent information for users who may not be able to access images, video, and audio files (see [Accessibility](https://curatescape.org/accessibility/)).
 
 ![Content Layout 2](https://user-images.githubusercontent.com/441279/183951566-634e3b01-7be5-4dc4-817f-fd1d97714cf0.png)
 
-## Content Layout | Part 3
+## Content Layout | Parts 9-14
 9. **Map**: Use the _Map_ tab on the editor form to set the coordinates and zoom level for the map location. The hero image will appear in the map info window.
 10. **Street Address**: The street address is the first part of the map caption, which is important for providing text-equivalent information to users who may not be able to access the interactive map (see [Accessibility](https://curatescape.org/accessibility/)). Use the _Curatescape Story: Street Address_ field to enter an address, formatted as a single line (e.g. "401 Euclid Avenue, Cleveland, Ohio"). Line breaks will be removed.
 11. **Access Info**: This is the second part of the map caption, which is important for providing text-equivalent information to users who may not be able to access the interactive map (see [Accessibility](https://curatescape.org/accessibility/)). Use the _Curatescape Story: Access Information_ field to communicate additional information to users, such as whether the location is accessible to the public, how to find the location, if it has been demolished, how the location relates to the story, etc.

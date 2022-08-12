@@ -23,7 +23,7 @@ __Warning:__ Copy-pasting text from rich text editors or word processors like Mi
 #### Suggested Text Editing tools ####
 It is recommended that users compose content directly into the Omeka interface or use a plain text/code editor to write offline drafts. Here are some good free options.
 - [Atom](https://atom.io/) for Mac, Windows, and Linux
-- [TextWrangler](http://www.barebones.com/products/textwrangler/ ) for Mac
+- [BBEdit](http://www.barebones.com/products/bbedit/ ) for Mac
 - [NotePad++](http://notepad-plus-plus.org/ ) for Windows and Linux. 
 
 ## Images ##

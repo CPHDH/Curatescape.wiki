@@ -82,9 +82,8 @@ _It is recommended to name files prior to upload according to the example: siten
 
 #### Suggested Settings for Mobile Streaming ####
 
-- Target size: 20Mb maximum
-- Target bitrate: 1mbps or higher as needed
+- Target size: 100Mb maximum
 
-_**Note for self-hosted sites only:**_ 
-Add the following to the .htaccess file in the root of your installation:
-`AddType video/mp4 mp4 m4v`
+_**Note:**_ 
+- You may need to add the following to the .htaccess file in the root of your installation: `AddType video/mp4 mp4 m4v`
+- Your hosting provider may place a limit on file upload sizes. The default max on Reclaim is 150Mb.

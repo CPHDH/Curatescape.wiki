@@ -8,7 +8,7 @@ The screenshots below are using the _Curatescape Echo_ theme, but most of the sa
 ## Content Layout | Parts 1-7
 See annotated screenshot below.
 
-1. **Subject**: This component is created using (in order of priority) the first _Dublin Core: Subject_ term or the first _Tag_. If no subject or tag is present, the item label will be used (e.g. Story). The text will link to the relevant list of items.
+1. **Subject**: This component is created using (in order of priority) the name of the Collection for the item, the first _Dublin Core: Subject_ term or the first _Tag_. If no collection, subject, or tag is present, the item label will be used (e.g. Story). The text will link to the relevant list of items. You can configure which fields are used here in theme settings under _Item Headers_.
 2. **Title**: This component is created using the _Dublin Core: Title_. Avoid putting line breaks in the _Dublin Core: Title_ field.
 3. **Subtitle**: This component is created using the _Curatescape Story: Subtitle_ field. Avoid putting line breaks in the _Curatescape Story: Subtitle_ field.
 4. **Creator**: This component is created using the _Dublin Core: Creator_. For items with multiple authors, use the _Add Input_ button to add additional authors in their own separate field. The byline for items with multiple authors will be formatted with an ampersand separating names and/or with (Oxford) comma separating names when there are more than two (e.g. "by Jane Doe & John Doe" or "by Jane Doe, John Doe, & James Doe"). The text for each author name will be linked to a list of items containing the identical author name. If no text is present, the byline will read "by [site title]". Do not use HTML in the _Dublin Core: Creator_ field.

@@ -17,8 +17,11 @@ As of Curatescape Version 1.0, client application source code is not publicly av
 - [[Creating a tour]]
 
 ## Frequently Asked Questions ##
+### Where can I get help if I have general questions?
+For most general questions pertaining to Curatescape themes and plugins, you can use the [Curatescape forum](https://forum.curatescape.org/). If you have questions about Omeka (including installation, server configuration, user management, etc), please use the [Omeka forum](https://forum.omeka.org/) instead.
+
 ### How do I request a feature or submit a bug report?
-For most general questions, you can use the [Curatescape Forum](https://forum.curatescape.org/). If you are a developer, please use the Issues tracker at [github.com/CPHDH/Curatescape/issues](https://github.com/CPHDH/Curatescape/issues) to submit detailed bug reports, etc.
+The [Curatescape forum](https://forum.curatescape.org/) is a fine place to request features. If you are a developer, please use the [@CPHDH/Curatescape Issues tracker](https://github.com/CPHDH/Curatescape/issues) to submit detailed bug reports, etc.
 
 ### Can I create a Curatescape project with my own design and/or branding?
 Yes. While paid Curatescape projects include some customizable elements, licensing organizations and individuals may wish to create their own look from scratch. Please review [[Custom logo and theme design]] for details on compatibility requirements and other considerations.

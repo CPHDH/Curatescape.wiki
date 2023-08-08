@@ -1,17 +1,17 @@
 [&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/)
 
-Creating a story is as simple as uploading a traditional item in Omeka. In fact, it may be a bit easier. 
+Creating a story is as simple as uploading a traditional item in Omeka. In fact, it may be a bit easier. This guide assumes you have already installed and activated the Curatescape Admin Helper plugin, using the default settings.
 
 Log in and navigate to _Items_, then click the _Add New_ button. You will see 4 tabs (Dublin Core, Item Type Metadata, Files, Tags, Map). Each tab includes a yellow "How-to" box that contains useful tips. Fill in the fields for each tab. 
-* **Dublin Core** is used for the _Title_, _Creator(s)_, and _Subject(s)_. Use the _Add Input_ button when adding more than one _Creator_ or _Subject_.
-* In the **Item Type Metadata** tab, choose _Curatescape Story_ from the dropdown to reveal custom fields for your story. the main text content goes in the _Story_ field. Complete as many of the fields as possible for the best result. Refer to the [[Content Layout Guide]] for additional information. Use the _Add Input_ button when adding more than one _Factoid_ or _Related Resource_.
-* Add files to the **Files** tab. After saving your item, you will need to return to this section to add additional metadata for each file. You can re-order files by dragging and dropping into the desired order.
-* Add tags in the **Tags** tab. Be sure to use the green _Add Tags_ button before saving the item.
-* In the **Map** tab, enter a search term, address, or coordinates into the input field and use the _Find_ button to add a pin to the map. Alternately, you may use your mouse pointer to place a pin directly on the map.
+- **Dublin Core** is used for the _Title_, _Creator(s)_, and _Subject(s)_. Use the _Add Input_ button when adding more than one _Creator_ or _Subject_.
+- In the **Item Type Metadata** tab, choose _Curatescape Story_ from the dropdown to reveal custom fields for your story. the main text content goes in the _Story_ field and should be at least a few paragraphs long. Complete as many of the fields as possible for the best result. Refer to the [[Content Layout Guide]] for additional information. Use the _Add Input_ button when adding more than one _Factoid_ or _Related Resource_.
+- Add files to the **Files** tab. After saving your item, you will need to return to this section to add additional metadata for each file. You can re-order files by dragging and dropping into the desired order.
+- Add tags in the **Tags** tab. Be sure to use the green _Add Tags_ button before saving the item.
+- In the **Map** tab, enter a search term, address, or coordinates into the input field and use the _Find_ button to add a pin to the map. Alternately, you may use your mouse pointer to place a pin directly on the map.
 
-Press the "Add Item" to save the item.
+Press _Add Item_ to save the item for the first time.
 
-_After saving_, return to the item record and click the edit links for each uploaded file. Follow the instructions to add file-level metadata. This metadata is used to create the captions and list views for each file.
+_After saving_, return to the item record and click the edit links for each uploaded file. Use the form to add file-level metadata. This metadata is used to create the captions and list views for each file.
 
 ## Important Notes
 

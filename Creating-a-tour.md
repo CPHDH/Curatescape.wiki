@@ -7,3 +7,7 @@ Log in and navigate to _Tours_, then click the _Add a Tour_ button.
 Press _Add Tour_ to save the tour for the first time.
 
 https://github.com/CPHDH/Curatescape/assets/441279/f4325841-4002-4dc3-b0aa-b8c261c0b710
+
+## Important Notes
+- Only items that have a mapped location may be added to a tour
+

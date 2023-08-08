@@ -53,4 +53,11 @@ There are many ways to migrate or ingest content into Omeka. However, in most ca
 ### My Curatescape site doesn't have a "Curatescape Story" item type!
 Simply install the [CuratescapeAdminHelper](https://github.com/CPHDH/CuratescapeAdminHelper) plugin. Activating the plugin will automatically create the "Curatescape Story" item type and a bunch of handy custom fields. It will also add some helpful options to the admin user interface. 
 
-Additional FAQ info is available at [curatescape.org/about/faq](https://curatescape.org/about/faq/)
+### I have a question about analytics.
+Please review the [Project Launch Guide](https://curatescape.org/docs/project-launch-guide/).
+
+### I have a question about promoting my project.
+Please review the post [Promoting Your App Project](https://curatescape.org/promoting-your-app-project/).
+
+### I have a question that is not answered here!
+Additional FAQ info is available at [curatescape.org/about/faq](https://curatescape.org/about/faq/). Please check out the [Curatescape forum](https://forum.curatescape.org/) to see if your question has already been asked and answered.

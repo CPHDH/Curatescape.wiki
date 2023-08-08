@@ -1,5 +1,9 @@
 [&larr;Wiki Home](https://github.com/CPHDH/Curatescape/wiki/)
 
-To create a tour, simply log into your site and go the the `/admin/` dashboard area. Go to the Tours section and click the green "Add a Tour" button.
+Log in and navigate to _Tours_, then click the _Add a Tour_ button. 
+- Fill out each input field to add the core information for the tour. 
+- Under _Tour Items_, use the search input field to type in the name of an existing item you would like to include. Select from the results using your mouse or arrow keys and return button. See video below.
 
-Fill in each field, then click the Items tab at the top of the screen to add existing stories from your database.
+Press _Add Tour_ to save the tour for the first time.
+
+https://github.com/CPHDH/Curatescape/assets/441279/f4325841-4002-4dc3-b0aa-b8c261c0b710

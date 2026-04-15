@@ -45,7 +45,7 @@ _<nowiki>*</nowiki>Paint does not have an option for downsampling images but is 
 #### Suggested Settings for Mobile Viewing ####
 
 - Filesize: less than 200Kb
-- Dimensions: 1,080px on longest side (larger as needed; images of less than 800px are not recommended)
+- Dimensions: 1440px on longest side (larger as needed; images of less than 800px are not recommended)
 - Resolution: will vary between images (see [[Image Downsampling]])
 
 _It is recommended to name files prior to upload according to the example: sitename-source-imagetitle.jpg_

@@ -17,7 +17,7 @@ __Warning:__ Copy-pasting text from rich text editors or word processors like Mi
 
 #### Suggested Text Length ####
 
-- Main text: approximately 500-700 words
+- Main text: approximately 500 words or more
 - Media captions (images, audio, video): approximately 100 words, followed by uniform citation)
 
 #### Suggested Text Editing tools ####

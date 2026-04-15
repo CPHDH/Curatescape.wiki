@@ -17,8 +17,8 @@ __Warning:__ Copy-pasting text from rich text editors or word processors like Mi
 
 #### Suggested Text Length ####
 
-- Main text: approximately 500 words or more
-- Media captions (images, audio, video): approximately 100 words, followed by uniform citation)
+- Main text: 500 words or more
+- Media captions (images, audio, video): 1 paragraph
 
 #### Suggested Text Editing tools ####
 It is recommended that users compose content directly into the Omeka interface or use a plain text/code editor to write offline drafts. Here are some good free options.
